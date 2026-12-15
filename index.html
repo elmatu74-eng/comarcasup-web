@@ -882,7 +882,7 @@
     }
 
     .brand-logo img {
-      height: 46px;
+      height: 54px;
       width: auto;
       display: block
     }
@@ -898,7 +898,7 @@
       }
 
       .brand-logo img {
-        height: 38px
+        height: 44px
       }
 
       .header-cta {
@@ -966,20 +966,135 @@
 
     .equipo-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 440px));
-      gap: 2rem 2.4rem
-    }
-
-    .instr-carnet {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: var(--radius)
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.4rem
     }
 
     .instr h3 {
-      font-size: 1.5rem;
-      margin: .9rem 0 .5rem
+      font-size: 1.2rem;
+      margin: .7rem 0 0;
+      text-align: center
+    }
+
+    /* Carnet que gira al tocarlo */
+    .flip {
+      position: relative;
+      aspect-ratio: 3 / 2;
+      perspective: 1000px
+    }
+
+    .flip-inner {
+      position: absolute;
+      inset: 0;
+      transform-style: preserve-3d;
+      transition: transform .6s ease
+    }
+
+    .flip.is-flipped .flip-inner {
+      transform: rotateY(180deg)
+    }
+
+    .flip-front,
+    .flip-back {
+      position: absolute;
+      inset: 0;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      border-radius: var(--radius);
+      overflow: hidden
+    }
+
+    .flip-front img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .flip-back {
+      transform: rotateY(180deg);
+      background: var(--profundo);
+      color: #fff;
+      padding: .55rem .8rem;
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto
+    }
+
+    .flip-back .certs {
+      margin: auto 0
+    }
+
+    .flip-back .certs li:first-child {
+      border-top: 0
+    }
+
+    .flip.is-flipped .flip-hint {
+      opacity: 0
+    }
+
+
+    .flip-back .certs li {
+      color: #fff;
+      font-size: .76rem;
+      line-height: 1.25;
+      padding: .28rem 0;
+      border-top: 1px solid rgba(255, 255, 255, .22)
+    }
+
+    .flip-btn {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+      border-radius: var(--radius)
+    }
+
+    .flip-btn:focus-visible {
+      outline: 3px solid var(--azul);
+      outline-offset: 3px
+    }
+
+    .flip-hint {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .94);
+      color: var(--profundo);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, .25)
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      .flip-inner {
+        transition: none
+      }
+    }
+
+    @media(max-width:860px) {
+      .equipo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+      }
     }
 
     .certs {
@@ -1004,8 +1119,14 @@
     /* Próximas fechas */
     .ev-lista {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 360px));
+      justify-content: center;
       gap: 1.2rem
+    }
+
+    .ev-lista .ev-vacio {
+      grid-column: 1 / -1;
+      text-align: center
     }
 
     .ev-card {
@@ -1099,8 +1220,7 @@
     }
 
     @media(max-width:520px) {
-      .clases-grid,
-      .equipo-grid {
+      .clases-grid {
         grid-template-columns: 1fr
       }
     }
@@ -1119,8 +1239,8 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand brand-logo" href="#top" aria-label="Comarca SUP — inicio">
-        <img src="assets/logo-comarca.webp" alt="Comarca SUP — Asociación Civil, Patagonia Argentina" width="48"
-          height="49">
+        <img src="assets/logo-escuela.webp" alt="Comarca SUP — Asociación Civil, Escuela, Patagonia Argentina" width="54"
+          height="54">
         Comarca<b>SUP</b>
       </a>
       <nav class="nav" aria-label="Secciones">
@@ -1207,7 +1327,8 @@
         <div class="card">
           <h3>Modalidades</h3>
           <ul class="lista">
-            <li>Clase suelta</li>
+            <li>Clases individuales</li>
+            <li>Clases grupales</li>
             <li>Pack de 4 clases</li>
             <li>Pack de 8 clases</li>
           </ul>
@@ -1223,8 +1344,10 @@
         <div class="card">
           <h3>Qué incluye</h3>
           <ul class="lista">
-            <li>Tabla, remo, chaleco y leash</li>
-            <li>Instructor certificado, grupos de hasta 10</li>
+            <li><b>Equipo completo:</b> tabla, remo, chaleco y leash</li>
+            <li>Instructor certificado</li>
+            <li>Seguro</li>
+            <li>Grupos de hasta 10 personas</li>
             <li>Edad mínima: 12 años</li>
           </ul>
         </div>
@@ -1242,40 +1365,88 @@
     <div class="wrap">
       <p class="eyebrow">Equipo</p>
       <h2 class="h2">Instructores certificados</h2>
-      <p class="equipo-bajada">La seguridad va primero. Nos formamos con <b>ASUPCA</b> (Asociación SUP Costa Atlántica), que certifica instructores de SUP, y con <b>SUP RESCUE</b>, especialistas en seguridad acuática para deportes con tabla. Abajo, las certificaciones de cada instructor.</p>
+      <p class="equipo-bajada">La seguridad va primero. Nos formamos con <b>ASUPCA</b> (Asociación SUP Costa Atlántica), que certifica instructores de SUP, y con <b>SUP RESCUE</b>, especialistas en seguridad acuática para deportes con tabla. Tocá cada carnet para ver sus certificaciones.</p>
       <div class="equipo-grid">
         <article class="instr">
-          <img class="instr-carnet" src="assets/equipo/carnet-sergio-campozano.webp" alt="Carnet de instructor de SUP de ASUPCA de Sergio Campozano" width="900" height="600" loading="lazy">
+          <div class="flip">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="assets/equipo/carnet-sergio-campozano.webp" alt="Carnet de instructor de SUP de ASUPCA de Sergio Campozano" width="900" height="600" loading="lazy">
+              </div>
+              <div class="flip-back" id="certs-sergio-campozano" aria-hidden="true">
+                <ul class="certs">
+                <li>Instructor de SUP · ASUPCA</li>
+                <li>Primeros auxilios, RCP y DEA · ACES Internacional</li>
+                <li>Prevención de lesiones en SUP · KineSUP</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="flip-btn" aria-expanded="false" aria-controls="certs-sergio-campozano">
+              <span class="sr-only">Ver certificaciones de Sergio Campozano</span>
+              <span class="flip-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M20 11a8 8 0 0 0-14.3-4.9M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9M20 20v-4h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </div>
           <h3>Sergio Campozano</h3>
-          <ul class="certs">
-            <li>Instructor de SUP · ASUPCA</li>
-            <li>Primeros auxilios, RCP y DEA · ACES Internacional</li>
-            <li>Prevención de lesiones en SUP · KineSUP</li>
-          </ul>
         </article>
         <article class="instr">
-          <img class="instr-carnet" src="assets/equipo/carnet-dolly-perez.webp" alt="Carnet de instructora de SUP de ASUPCA de Dolly Pérez" width="900" height="600" loading="lazy">
+          <div class="flip">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="assets/equipo/carnet-dolly-perez.webp" alt="Carnet de instructora de SUP de ASUPCA de Dolly Pérez" width="900" height="600" loading="lazy">
+              </div>
+              <div class="flip-back" id="certs-dolly-perez" aria-hidden="true">
+                <ul class="certs">
+                <li>Instructora de SUP · ASUPCA</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="flip-btn" aria-expanded="false" aria-controls="certs-dolly-perez">
+              <span class="sr-only">Ver certificaciones de Dolly Pérez</span>
+              <span class="flip-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M20 11a8 8 0 0 0-14.3-4.9M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9M20 20v-4h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </div>
           <h3>Dolly Pérez</h3>
-          <ul class="certs">
-            <li>Instructora de SUP · ASUPCA</li>
-          </ul>
         </article>
         <article class="instr">
-          <img class="instr-carnet" src="assets/equipo/carnet-yesica-moller.webp" alt="Carnet de instructora de SUP de ASUPCA de Yesica Moller" width="900" height="600" loading="lazy">
+          <div class="flip">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="assets/equipo/carnet-yesica-moller.webp" alt="Carnet de instructora de SUP de ASUPCA de Yesica Moller" width="900" height="600" loading="lazy">
+              </div>
+              <div class="flip-back" id="certs-yesica-moller" aria-hidden="true">
+                <ul class="certs">
+                <li>Instructora de SUP · ASUPCA</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="flip-btn" aria-expanded="false" aria-controls="certs-yesica-moller">
+              <span class="sr-only">Ver certificaciones de Yesica Moller</span>
+              <span class="flip-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M20 11a8 8 0 0 0-14.3-4.9M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9M20 20v-4h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </div>
           <h3>Yesica Moller</h3>
-          <ul class="certs">
-            <li>Instructora de SUP · ASUPCA</li>
-          </ul>
         </article>
         <article class="instr">
-          <img class="instr-carnet" src="assets/equipo/carnet-matias-gaitan.webp" alt="Carnet de instructor de SUP de ASUPCA de Matías Gaitán" width="900" height="600" loading="lazy">
+          <div class="flip">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="assets/equipo/carnet-matias-gaitan.webp" alt="Carnet de instructor de SUP de ASUPCA de Matías Gaitán" width="900" height="600" loading="lazy">
+              </div>
+              <div class="flip-back" id="certs-matias-gaitan" aria-hidden="true">
+                <ul class="certs">
+                <li>Instructor de SUP · ASUPCA</li>
+                <li>Seguridad acuática en deportes con tabla · SUP RESCUE</li>
+                <li>Primeros auxilios, RCP y DEA · ACES Internacional</li>
+                <li>Prevención de lesiones en SUP · KineSUP</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="flip-btn" aria-expanded="false" aria-controls="certs-matias-gaitan">
+              <span class="sr-only">Ver certificaciones de Matías Gaitán</span>
+              <span class="flip-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M20 11a8 8 0 0 0-14.3-4.9M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9M20 20v-4h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </div>
           <h3>Matías Gaitán</h3>
-          <ul class="certs">
-            <li>Instructor de SUP · ASUPCA</li>
-            <li>Seguridad acuática en deportes con tabla · SUP RESCUE</li>
-            <li>Primeros auxilios, RCP y DEA · ACES Internacional</li>
-            <li>Prevención de lesiones en SUP · KineSUP</li>
-          </ul>
         </article>
       </div>
     </div>
@@ -1362,14 +1533,14 @@
         </div>
         <div class="spot">
           <span class="tag">Patagones · Buenos Aires</span>
-          <h3>Chiringuito Azul / Club Piedra Buena</h3>
-          <p>Entrada al Club Piedra Buena, Carmen de Patagones, sobre la otra orilla del río.</p>
+          <h3>Chiringuito Azul</h3>
+          <p>Segunda bajada de Carmen de Patagones, sobre la otra orilla del río.</p>
           <a class="btn btn-magenta" href="https://maps.app.goo.gl/tRvebLpJVrriS4Tc6" target="_blank"
             rel="noopener">Cómo llegar</a>
         </div>
         <div class="spot">
           <span class="tag">Patagones · Buenos Aires</span>
-          <h3>El Pasillo</h3>
+          <h3>El Pasillo / Club Piedra Buena</h3>
           <p>Carmen de Patagones. Tiene un boyado para practicar técnica y recorridos.</p>
           <a class="btn btn-magenta" href="https://www.google.com/maps/search/?api=1&amp;query=-40.791407,-63.022568" target="_blank"
             rel="noopener">Cómo llegar</a>
@@ -1668,6 +1839,16 @@
       const start = () => { let on = false; setInterval(() => { on = !on; rot.classList.toggle('on', on); }, 7000); };
       if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
     })();
+  </script>
+  <script>
+    document.querySelectorAll('.flip-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var card = btn.closest('.flip');
+        var abierto = card.classList.toggle('is-flipped');
+        btn.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+        card.querySelector('.flip-back').setAttribute('aria-hidden', abierto ? 'false' : 'true');
+      });
+    });
   </script>
   <script src="calendario.js" defer></script>
 </body>
