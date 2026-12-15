@@ -1097,6 +1097,14 @@
       }
     }
 
+    @media(max-width:520px) {
+      .equipo-grid {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+        margin: 0 auto
+      }
+    }
+
     .certs {
       list-style: none;
       margin: 0;
@@ -1346,7 +1354,7 @@
           <ul class="lista">
             <li><b>Equipo completo:</b> tabla, remo, chaleco y leash</li>
             <li>Instructor certificado</li>
-            <li>Seguro</li>
+            <li>Seguro de accidentes personales</li>
             <li>Grupos de hasta 10 personas</li>
             <li>Edad mínima: 12 años</li>
           </ul>
@@ -1437,7 +1445,6 @@
                 <li>Instructor de SUP · ASUPCA</li>
                 <li>Seguridad acuática en deportes con tabla · SUP RESCUE</li>
                 <li>Primeros auxilios, RCP y DEA · ACES Internacional</li>
-                <li>Prevención de lesiones en SUP · KineSUP</li>
                 </ul>
               </div>
             </div>
@@ -1600,7 +1607,7 @@
       <div class="logos">
         <!-- Dejá caer los logos en assets/sponsors/ y reemplazá cada slot por:
            <div class="sponsor-slot"><img src="assets/sponsors/logo1.webp" alt="Nombre del sponsor"></div> -->
-        <div class="sponsor-slot"><img src="assets/sponsors/ysk.webp" alt="YSK" loading="lazy"></div>
+        <a class="sponsor-slot" href="https://yskshop.mitiendanube.com/?utm_source=comarcasup&amp;utm_medium=web&amp;utm_campaign=sponsors" target="_blank" rel="noopener"><img src="assets/sponsors/ysk.webp" alt="YSK, tienda online" loading="lazy"></a>
         <!-- Sin convenio por ahora (se muestran solo sponsors con convenio):
         <div class="sponsor-slot"><img src="assets/sponsors/nutriapi.webp" alt="Barritas NutriApi" loading="lazy"></div>
         <div class="sponsor-slot"><img src="assets/sponsors/quenchastre.webp" alt="Quenchastre" loading="lazy"></div>
