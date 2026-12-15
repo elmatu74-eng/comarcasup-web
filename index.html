@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Comarca SUP — Clases de Stand Up Paddle en Viedma y Patagones</title>
+  <meta name="description"
+    content="Escuela y asociación civil de Stand Up Paddle en Viedma y Carmen de Patagones, sobre el Río Negro. Clases para todos los niveles con tabla, chaleco, seguro e instructor. Anotate por WhatsApp.">
+  <link rel="canonical" href="https://comarcasup.com.ar/">
+
+  <!-- Previsualización al compartir el link (WhatsApp, Facebook, Instagram) -->
+  <meta property="og:title" content="Comarca SUP — Stand Up Paddle en Viedma y Patagones">
+  <meta property="og:description"
+    content="Clases de SUP para todos los niveles sobre el Río Negro. Tabla, chaleco, seguro e instructor incluidos.">
+  <meta property="og:image" content="https://comarcasup.com.ar/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Clase de Stand Up Paddle de Comarca SUP en el Río Negro, bajo el puente ferroviario Viedma–Patagones">
+  <meta property="og:url" content="https://comarcasup.com.ar/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Tipografías de marca -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;0,800;0,900&family=Open+Sans:wght@600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Datos estructurados: ayudan a que Google entienda la entidad -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "Comarca SUP — Escuela y Asociación Civil de Stand Up Paddle",
+  "description": "Escuela y asociación civil sin fines de lucro de Stand Up Paddle en Viedma y Carmen de Patagones, sobre el Río Negro.",
+  "url": "https://comarcasup.com.ar",
+  "email": "comarcasup@gmail.com",
+  "telephone": "+5492920404091",
+  "sport": "Stand Up Paddle",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Viedma",
+    "addressRegion": "Río Negro",
+    "addressCountry": "AR"
+  },
+  "areaServed": ["Viedma", "Carmen de Patagones"],
+  "sameAs": [
+    "https://instagram.com/comarca_sup",
+    "https://facebook.com/Comarca_sup"
+  ]
+}
+</script>
+
+  <style>
+    /* ============================================================
+   COMARCA SUP — sistema claro
+   celeste #009ee3 (Viedma) · azul río #0d4a6b (Patagones)
+   La firma: dos segmentos sólidos separados por un vacío blanco
+   — las dos orillas, y el río entre ellas. Sin degradés.
+   ============================================================ */
+    :root {
+      --blanco: #ffffff;
+      --gris: #e8e8e8;
+      --gris-suave: #f5f6f7;
+      --azul: #009ee3;
+      --azul-hover: #0086c2;
+      --profundo: #0d4a6b;
+      --profundo-hover: #0a3c57;
+      --tinta: #2b3a45;
+      --texto: #46555f;
+      --muted: #7a868e;
+      --wa: #1da851;
+      --wa-hover: #178a43;
+      --radius: 4px;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      font-family: "Nunito Sans", system-ui, -apple-system, sans-serif;
+      color: var(--texto);
+      background: var(--blanco);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block
+    }
+
+    a {
+      color: var(--azul)
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Bebas Neue", "Open Sans", sans-serif;
+      font-weight: 400;
+      color: var(--tinta);
+      line-height: .97;
+      letter-spacing: .8px;
+      margin: 0
+    }
+
+    section {
+      scroll-margin-top: 74px
+    }
+
+    .wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 1.25rem
+    }
+
+    .eyebrow {
+      display: block;
+      margin: 0 0 1rem;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 700;
+      font-size: .74rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--profundo)
+    }
+
+    .h2 {
+      font-size: clamp(2.1rem, 5.5vw, 3.1rem);
+      margin-bottom: clamp(1.4rem, 3vw, 2.1rem)
+    }
+
+    /* Botones: rectos, tipográficos, nada de píldoras */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      border: 0;
+      cursor: pointer;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 700;
+      font-size: .84rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: .95rem 1.6rem;
+      border-radius: var(--radius);
+      text-decoration: none;
+      transition: background .15s ease, border-color .15s ease, color .15s ease
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid var(--azul);
+      outline-offset: 3px
+    }
+
+    .btn-wa {
+      background: var(--wa);
+      color: #fff
+    }
+
+    .btn-wa:hover {
+      background: var(--wa-hover)
+    }
+
+    .btn-magenta {
+      background: var(--profundo);
+      color: #fff
+    }
+
+    .btn-magenta:hover {
+      background: var(--profundo-hover)
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, .75)
+    }
+
+    .btn-ghost:hover {
+      background: #fff;
+      color: var(--profundo);
+      border-color: #fff
+    }
+
+    .ico {
+      width: 18px;
+      height: 18px;
+      flex: none;
+      fill: currentColor
+    }
+
+    /* ---------- Header ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, .94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--gris)
+    }
+
+    .site-header .wrap {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      height: 66px
+    }
+
+    .brand {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 1.7rem;
+      letter-spacing: 1.5px;
+      color: var(--tinta);
+      text-decoration: none;
+      line-height: 1;
+      white-space: nowrap
+    }
+
+    .brand b {
+      color: var(--azul);
+      font-weight: 400
+    }
+
+    .nav {
+      display: flex;
+      gap: 1.3rem;
+      margin-left: auto;
+      overflow-x: auto;
+      scrollbar-width: none
+    }
+
+    .nav::-webkit-scrollbar {
+      display: none
+    }
+
+    .nav a {
+      font-family: "Open Sans", sans-serif;
+      font-weight: 600;
+      font-size: .86rem;
+      color: var(--texto);
+      text-decoration: none;
+      white-space: nowrap;
+      padding: .35rem 0;
+      border-bottom: 2px solid transparent
+    }
+
+    .nav a:hover {
+      color: var(--profundo);
+      border-color: var(--azul)
+    }
+
+    .header-cta {
+      margin-left: .4rem;
+      padding: .5rem .9rem;
+      font-size: .7rem;
+      gap: .45rem
+    }
+
+    .header-cta .ico {
+      width: 15px;
+      height: 15px
+    }
+
+    @media(max-width:860px) {
+      .nav {
+        display: none
+      }
+
+      .header-cta {
+        margin-left: auto
+      }
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative;
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      color: #fff;
+      background: var(--profundo) url('assets/hero.webp') center/cover no-repeat
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(9, 42, 62, .52)
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 3;
+      max-width: 760px;
+      padding: 5rem 0
+    }
+
+    .hero .eyebrow {
+      color: #dff2fc
+    }
+
+    @media(max-width:420px) {
+      .hero .eyebrow {
+        letter-spacing: .14em
+      }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 8vw, 5rem);
+      color: #fff
+    }
+
+    .hero h1 .h1-l {
+      display: block
+    }
+
+    .hero p {
+      font-size: clamp(1.05rem, 2.4vw, 1.28rem);
+      max-width: 580px;
+      margin: 1.15rem 0 1.9rem;
+      color: #eef6fa;
+      font-weight: 600;
+      line-height: 1.55
+    }
+
+    .hero .btn-wa {
+      font-size: .8rem;
+      padding: .85rem 1.4rem
+    }
+
+    /* ---------- Bloques ---------- */
+    .block {
+      padding: clamp(3.5rem, 8vw, 6rem) 0
+    }
+
+    .block.soft {
+      background: var(--gris-suave);
+      border-top: 1px solid var(--gris);
+      border-bottom: 1px solid var(--gris)
+    }
+
+    /* Nosotros */
+    .nosotros-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center
+    }
+
+    .nosotros-grid p {
+      font-size: 1.06rem;
+      margin: 0 0 1.05rem;
+      color: var(--texto)
+    }
+
+    .nosotros-close {
+      margin-top: 1.6rem;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--tinta);
+      line-height: 1.5
+    }
+
+    .nosotros-media {
+      border: 1px solid var(--gris);
+      border-radius: var(--radius);
+      overflow: hidden
+    }
+
+    .nosotros-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      aspect-ratio: 4/3
+    }
+
+    /* Clima */
+    .clima-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 1.4rem;
+      align-items: start
+    }
+
+    .card {
+      background: var(--blanco);
+      border: 1px solid var(--gris);
+      border-radius: var(--radius);
+      padding: 1.4rem
+    }
+
+    .card h3 {
+      font-size: 1.6rem;
+      margin-bottom: .3rem;
+      color: var(--profundo)
+    }
+
+    .wg-box {
+      min-height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .wg-loading {
+      color: var(--muted);
+      font-size: .92rem
+    }
+
+    .tide-list {
+      list-style: none;
+      margin: .6rem 0 0;
+      padding: 0
+    }
+
+    .tide-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: .6rem 0;
+      border-bottom: 1px solid var(--gris);
+      font-size: 1.02rem
+    }
+
+    .tide-list li b {
+      font-family: "Open Sans", sans-serif;
+      color: var(--tinta)
+    }
+
+    .tide-clock {
+      display: flex;
+      justify-content: center;
+      margin: .2rem 0 .9rem
+    }
+
+    .tide-clock svg {
+      width: 170px;
+      height: 170px
+    }
+
+    .tide-clock-lbl {
+      font-family: "Open Sans", sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      fill: var(--muted)
+    }
+
+    .tide-clock-lbl--sub {
+      fill: var(--azul)
+    }
+
+    .tide-clock-lbl--baj {
+      fill: var(--profundo)
+    }
+
+    .tide-status {
+      font-size: .95rem;
+      color: var(--texto);
+      margin: 0 0 .9rem;
+      text-align: center
+    }
+
+    .tide-status strong {
+      color: var(--tinta)
+    }
+
+    .tide-flag {
+      display: inline-block;
+      margin-top: .75rem;
+      font-size: .78rem;
+      font-weight: 700;
+      color: var(--profundo);
+      background: var(--gris-suave);
+      border-radius: 2px;
+      padding: .4rem .65rem
+    }
+
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .7rem;
+      margin-top: 1.4rem
+    }
+
+    .link-pill {
+      display: inline-flex;
+      align-items: center;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 700;
+      font-size: .78rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--profundo);
+      text-decoration: none;
+      background: var(--blanco);
+      border: 1px solid var(--gris);
+      border-radius: var(--radius);
+      padding: .65rem 1.05rem;
+      transition: border-color .15s, color .15s
+    }
+
+    .link-pill:hover {
+      border-color: var(--azul);
+      color: var(--azul)
+    }
+
+    /* Galería */
+    .gal {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: .55rem
+    }
+
+    .gal button {
+      padding: 0;
+      border: 1px solid var(--gris);
+      cursor: pointer;
+      background: var(--gris-suave);
+      border-radius: 2px;
+      overflow: hidden;
+      aspect-ratio: 1;
+      display: block
+    }
+
+    .gal img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .35s ease, opacity .35s
+    }
+
+    .gal button:hover img {
+      transform: scale(1.05);
+      opacity: .94
+    }
+
+    .gal button:focus-visible {
+      outline: 3px solid var(--azul);
+      outline-offset: 2px
+    }
+
+    @media(max-width:820px) {
+      .gal {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    /* Lightbox */
+    .lb {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(10, 36, 52, .95);
+      display: none;
+      align-items: center;
+      justify-content: center
+    }
+
+    .lb.open {
+      display: flex
+    }
+
+    .lb img {
+      max-width: 92vw;
+      max-height: 86vh;
+      border-radius: 2px
+    }
+
+    .lb-btn {
+      position: absolute;
+      background: rgba(255, 255, 255, .14);
+      border: 0;
+      color: #fff;
+      width: 52px;
+      height: 52px;
+      border-radius: var(--radius);
+      font-size: 1.6rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .lb-btn:hover {
+      background: rgba(255, 255, 255, .28)
+    }
+
+    .lb-close {
+      top: 20px;
+      right: 20px
+    }
+
+    .lb-prev {
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%)
+    }
+
+    .lb-next {
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%)
+    }
+
+    /* Spots */
+    .spots-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+      margin-bottom: 1.4rem
+    }
+
+    .spot {
+      background: var(--blanco);
+      border: 1px solid var(--gris);
+      border-radius: var(--radius);
+      padding: 1.4rem
+    }
+
+    .spot .tag {
+      font-family: "Open Sans", sans-serif;
+      font-weight: 700;
+      font-size: .7rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--profundo);
+      display: inline-block;
+      margin-bottom: .7rem
+    }
+
+    .spot h3 {
+      font-size: 1.5rem;
+      margin-bottom: .2rem;
+      color: var(--tinta)
+    }
+
+    .spot p {
+      margin: .2rem 0 1.1rem;
+      font-size: .96rem;
+      color: var(--texto)
+    }
+
+    .map-frame {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--gris)
+    }
+
+    .map-frame iframe {
+      display: block;
+      width: 100%;
+      height: 380px;
+      border: 0
+    }
+
+    @media(max-width:820px) {
+      .spots-grid {
+        grid-template-columns: 1fr
+      }
+    }
+
+    /* Testimonios */
+    .test-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem
+    }
+
+    .test {
+      background: var(--blanco);
+      border: 1px solid var(--gris);
+      border-radius: var(--radius);
+      padding: 1.6rem 1.5rem 1.4rem
+    }
+
+    .test p {
+      margin: .6rem 0 1rem;
+      font-size: 1.02rem;
+      color: var(--texto);
+      font-style: italic
+    }
+
+    .test .who {
+      font-family: "Open Sans", sans-serif;
+      font-weight: 700;
+      color: var(--profundo);
+      font-size: .88rem;
+      letter-spacing: .04em;
+      text-transform: uppercase
+    }
+
+    @media(max-width:820px) {
+      .test-grid {
+        grid-template-columns: 1fr
+      }
+    }
+
+    /* Sponsors */
+    .sponsors {
+      text-align: center;
+      border-top: 1px solid var(--gris)
+    }
+
+    .sponsors .logos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 1.6rem;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1.5rem
+    }
+
+    .sponsor-slot {
+      height: 76px;
+      min-width: 110px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--blanco);
+      border: 0;
+      padding: 0 .5rem
+    }
+
+    .sponsor-slot img {
+      max-height: 72px;
+      width: auto
+    }
+
+    /* Cierre / Comunidad — azul río, no negro */
+    .cierre {
+      position: relative;
+      color: #fff;
+      background: var(--profundo);
+      text-align: center;
+      padding: clamp(3.5rem, 9vw, 6rem) 0;
+      overflow: hidden
+    }
+
+    .cierre h2 {
+      color: #fff;
+      font-size: clamp(2.3rem, 6vw, 3.4rem)
+    }
+
+    .cierre p {
+      max-width: 620px;
+      margin: 1rem auto 1.9rem;
+      color: #d6e6ef;
+      font-size: 1.08rem
+    }
+
+    /* Footer — claro */
+    .site-footer {
+      background: var(--gris-suave);
+      color: var(--texto);
+      border-top: 1px solid var(--gris);
+      padding: 3rem 0 2rem;
+      font-size: .95rem
+    }
+
+    .foot-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 2rem;
+      align-items: start
+    }
+
+    .site-footer .brand {
+      color: var(--tinta);
+      font-size: 2rem
+    }
+
+    .site-footer h4 {
+      font-family: "Open Sans", sans-serif;
+      font-size: .72rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--profundo);
+      margin: 0 0 .9rem
+    }
+
+    .foot-link {
+      display: flex;
+      align-items: center;
+      gap: .55rem;
+      color: var(--texto);
+      text-decoration: none;
+      margin-bottom: .55rem
+    }
+
+    .foot-link:hover {
+      color: var(--azul)
+    }
+
+    .foot-link .ico {
+      width: 17px;
+      height: 17px
+    }
+
+    .foot-legal {
+      margin-top: 2.2rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid var(--gris);
+      color: var(--muted);
+      font-size: .82rem;
+      line-height: 1.6
+    }
+
+    @media(max-width:760px) {
+      .foot-grid {
+        grid-template-columns: 1fr;
+        gap: 1.6rem
+      }
+    }
+
+    /* Sticky WhatsApp — cuadrado redondeado, no globo */
+    .wa-sticky {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      width: 54px;
+      height: 54px;
+      border-radius: 12px;
+      background: var(--wa);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 255, 255, .4);
+      transition: background .15s
+    }
+
+    .wa-sticky:hover {
+      background: var(--wa-hover)
+    }
+
+    .wa-sticky .ico {
+      width: 28px;
+      height: 28px;
+      fill: #fff
+    }
+
+    @media(max-width:860px) {
+
+      .nosotros-grid,
+      .clima-grid {
+        grid-template-columns: 1fr
+      }
+
+      .nosotros-media {
+        order: -1
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      * {
+        scroll-behavior: auto !important;
+        transition: none !important
+      }
+    }
+
+    /* Logo en el header */
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: .65rem
+    }
+
+    .brand-logo img {
+      height: 46px;
+      width: auto;
+      display: block
+    }
+
+    .brand-logo b {
+      font-weight: 700
+    }
+
+    @media(max-width:420px) {
+      .brand-logo {
+        font-size: 1.35rem;
+        gap: .45rem
+      }
+
+      .brand-logo img {
+        height: 38px
+      }
+
+      .header-cta {
+        padding: .55rem .8rem
+      }
+    }
+
+    /* Hero: fundido entre dos fotos (puente / cartel Viedma) */
+    .hero-rot {
+      position: absolute;
+      inset: 0;
+      background: url('assets/hero2.webp') center/cover no-repeat;
+      opacity: 0;
+      transition: opacity 1.6s ease;
+      z-index: 0
+    }
+
+    .hero-rot.on {
+      opacity: 1
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      .hero-rot {
+        transition: none
+      }
+    }
+
+    /* Clases */
+    .clases-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.2rem
+    }
+
+    .lista {
+      list-style: none;
+      margin: .6rem 0 0;
+      padding: 0
+    }
+
+    .lista li {
+      margin: 0 0 .5rem;
+      color: var(--texto);
+      line-height: 1.45
+    }
+
+    .lista b {
+      color: var(--tinta)
+    }
+
+    .clases-nota {
+      max-width: 720px;
+      margin: 1.6rem 0 1.4rem;
+      font-size: 1.04rem;
+      color: var(--texto)
+    }
+
+    /* Equipo */
+    .equipo-bajada {
+      max-width: 760px;
+      margin: 0 0 2rem;
+      font-size: 1.06rem;
+      color: var(--texto)
+    }
+
+    .equipo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 440px));
+      gap: 2rem 2.4rem
+    }
+
+    .instr-carnet {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius)
+    }
+
+    .instr h3 {
+      font-size: 1.5rem;
+      margin: .9rem 0 .5rem
+    }
+
+    .certs {
+      list-style: none;
+      margin: 0;
+      padding: 0
+    }
+
+    .certs li {
+      font-size: .9rem;
+      color: var(--texto);
+      padding: .45rem 0;
+      border-top: 1px solid var(--gris)
+    }
+
+    .instr-rol {
+      margin: 0;
+      font-size: .9rem;
+      color: var(--muted)
+    }
+
+    /* Próximas fechas */
+    .ev-lista {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.2rem
+    }
+
+    .ev-card {
+      display: flex;
+      gap: 1rem;
+      background: var(--blanco);
+      border: 1px solid var(--gris);
+      border-radius: var(--radius);
+      padding: 1.2rem
+    }
+
+    .ev-date {
+      flex: 0 0 64px;
+      align-self: flex-start;
+      text-align: center;
+      background: var(--profundo);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: .5rem .3rem
+    }
+
+    .ev-date--wide {
+      flex-basis: 88px
+    }
+
+    .ev-date b {
+      display: block;
+      font-family: "Bebas Neue", sans-serif;
+      font-weight: 400;
+      font-size: 1.7rem;
+      line-height: 1
+    }
+
+    .ev-date small {
+      font-family: "Open Sans", sans-serif;
+      font-weight: 700;
+      font-size: .68rem;
+      letter-spacing: .14em;
+      text-transform: uppercase
+    }
+
+    .ev-txt h3 {
+      font-size: 1.35rem;
+      margin: 0 0 .35rem
+    }
+
+    .ev-lugar,
+    .ev-cats,
+    .ev-org {
+      margin: 0 0 .25rem;
+      font-size: .9rem;
+      color: var(--texto)
+    }
+
+    .ev-cats {
+      color: var(--profundo);
+      font-weight: 700
+    }
+
+    .ev-link {
+      font-family: "Open Sans", sans-serif;
+      font-weight: 700;
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      text-decoration: none
+    }
+
+    .ev-link:focus-visible {
+      outline: 3px solid var(--azul);
+      outline-offset: 3px
+    }
+
+    .ev-vacio {
+      color: var(--muted)
+    }
+
+    .cierre .cierre-wa {
+      margin: 1.6rem auto 0;
+      font-size: .98rem
+    }
+
+    .cierre-wa a {
+      color: #fff
+    }
+
+    @media(max-width:960px) {
+      .clases-grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media(max-width:520px) {
+      .clases-grid,
+      .equipo-grid {
+        grid-template-columns: 1fr
+      }
+    }
+
+    @media(max-width:960px) {
+      .spots-grid {
+        grid-template-columns: 1fr 1fr
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand brand-logo" href="#top" aria-label="Comarca SUP — inicio">
+        <img src="assets/logo-comarca.webp" alt="Comarca SUP — Asociación Civil, Patagonia Argentina" width="48"
+          height="49">
+        Comarca<b>SUP</b>
+      </a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#clases">Clases</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#eventos">Fechas</a>
+        <a href="#clima">Clima y mareas</a>
+        <a href="#galeria">Galería</a>
+        <a href="#spots">Dónde estamos</a>
+        <a href="#asociate">Asociate</a>
+      </nav>
+      <a class="btn btn-wa header-cta"
+        href="https://wa.me/5492920404091?text=Hola!%20Quiero%20sumarme%20a%20las%20clases%20de%20SUP">
+        <svg class="ico" viewBox="0 0 24 24">
+          <path
+            d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" />
+        </svg>
+        Clases
+      </a>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="hero-rot" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-inner">
+        <p class="eyebrow">Escuela + asociación civil</p>
+        <h1><span class="h1-l">Remá el río que une</span> <span class="h1-l">las dos orillas</span></h1>
+        <p>Escuela de Stand Up Paddle en Viedma y Patagones. Te enseñamos desde cero, con tabla, chaleco, seguro e
+          instructor. Vos ponés las ganas; el río pone el resto.</p>
+        <a class="btn btn-wa"
+          href="https://wa.me/5492920404091?text=Hola!%20Quiero%20sumarme%20a%20las%20clases%20de%20SUP">
+          <svg class="ico" viewBox="0 0 24 24">
+            <path
+              d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" />
+          </svg>
+          ¡Hola! Quiero sumarme a las clases de SUP
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NOSOTROS ===================== -->
+  <section class="block" id="nosotros">
+    <div class="wrap nosotros-grid">
+      <div>
+        <p class="eyebrow">Nosotros</p>
+        <h2 class="h2">La pasión por el río, hecha comunidad</h2>
+        <p>Somos una escuela y asociación civil de Stand Up Paddle que une las dos orillas del Río Negro. Enseñamos a
+          remar desde cero, organizamos travesías y competencias, y acompañamos a quien busca perfeccionar su técnica.
+          Trabajamos con grupos reducidos de hasta 10 personas e instructores certificados, porque para nosotros el SUP
+          es sobre todo conectar con el río sin perder de vista la seguridad. Por eso también cuidamos las costas que
+          nos dan todo esto, con jornadas de limpieza junto a la comunidad.</p>
+        <p>Somos una asociación civil sin fines de lucro (Personería Jurídica N°&nbsp;4.189, Río Negro): lo que generamos
+          vuelve al río, a las clases y a la gente.</p>
+        <p class="nosotros-close">¿Te sumás a remar? Escribinos y arrancamos.</p>
+      </div>
+      <figure class="nosotros-media">
+        <img src="assets/nosotros.webp"
+          alt="Equipo y alumnos de Comarca SUP con la bandera de la asociación a orillas del Río Negro" loading="lazy"
+          width="1100" height="733">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== CLASES ===================== -->
+  <section class="block soft" id="clases">
+    <div class="wrap">
+      <p class="eyebrow">Clases</p>
+      <h2 class="h2">Cómo son las clases</h2>
+      <div class="clases-grid">
+        <div class="card">
+          <h3>Horarios</h3>
+          <ul class="lista">
+            <li><b>Lunes, miércoles y viernes:</b> 16 a 19 h</li>
+            <li><b>Martes y jueves:</b> 13 a 19 h</li>
+            <li><b>Sábados:</b> 9 a 18 h</li>
+            <li><b>Verano:</b> activos de diciembre a marzo</li>
+            <li><b>Duración:</b> 75 minutos por clase</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Modalidades</h3>
+          <ul class="lista">
+            <li>Clase suelta</li>
+            <li>Pack de 4 clases</li>
+            <li>Pack de 8 clases</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Niveles</h3>
+          <ul class="lista">
+            <li><b>Inicial:</b> desde cero</li>
+            <li><b>Intermedio</b></li>
+            <li><b>Avanzado</b></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Qué incluye</h3>
+          <ul class="lista">
+            <li>Tabla, remo, chaleco y leash</li>
+            <li>Instructor certificado, grupos de hasta 10</li>
+            <li>Edad mínima: 12 años</li>
+          </ul>
+        </div>
+      </div>
+      <p class="clases-nota">El precio y el lugar de la clase los coordinamos por WhatsApp: el punto de encuentro se define según el viento y la marea del día. Aceptamos efectivo, Mercado Pago y transferencia.</p>
+      <a class="btn btn-wa" href="https://wa.me/5492920404091?text=Hola!%20Quiero%20sumarme%20a%20las%20clases%20de%20SUP" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" /></svg>
+        Consultar por WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== EQUIPO ===================== -->
+  <section class="block" id="equipo">
+    <div class="wrap">
+      <p class="eyebrow">Equipo</p>
+      <h2 class="h2">Instructores certificados</h2>
+      <p class="equipo-bajada">La seguridad va primero. Nos formamos con <b>ASUPCA</b> (Asociación SUP Costa Atlántica), que certifica instructores de SUP, y con <b>SUP RESCUE</b>, especialistas en seguridad acuática para deportes con tabla. Abajo, las certificaciones de cada instructor.</p>
+      <div class="equipo-grid">
+        <article class="instr">
+          <img class="instr-carnet" src="assets/equipo/carnet-sergio-campozano.webp" alt="Carnet de instructor de SUP de ASUPCA de Sergio Campozano" width="900" height="600" loading="lazy">
+          <h3>Sergio Campozano</h3>
+          <ul class="certs">
+            <li>Instructor de SUP · ASUPCA</li>
+            <li>Primeros auxilios, RCP y DEA · ACES Internacional</li>
+            <li>Prevención de lesiones en SUP · KineSUP</li>
+          </ul>
+        </article>
+        <article class="instr">
+          <img class="instr-carnet" src="assets/equipo/carnet-dolly-perez.webp" alt="Carnet de instructora de SUP de ASUPCA de Dolly Pérez" width="900" height="600" loading="lazy">
+          <h3>Dolly Pérez</h3>
+          <ul class="certs">
+            <li>Instructora de SUP · ASUPCA</li>
+          </ul>
+        </article>
+        <article class="instr">
+          <img class="instr-carnet" src="assets/equipo/carnet-yesica-moller.webp" alt="Carnet de instructora de SUP de ASUPCA de Yesica Moller" width="900" height="600" loading="lazy">
+          <h3>Yesica Moller</h3>
+          <ul class="certs">
+            <li>Instructora de SUP · ASUPCA</li>
+          </ul>
+        </article>
+        <article class="instr">
+          <img class="instr-carnet" src="assets/equipo/carnet-matias-gaitan.webp" alt="Carnet de instructor de SUP de ASUPCA de Matías Gaitán" width="900" height="600" loading="lazy">
+          <h3>Matías Gaitán</h3>
+          <ul class="certs">
+            <li>Instructor de SUP · ASUPCA</li>
+            <li>Seguridad acuática en deportes con tabla · SUP RESCUE</li>
+            <li>Primeros auxilios, RCP y DEA · ACES Internacional</li>
+            <li>Prevención de lesiones en SUP · KineSUP</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CLIMA, VIENTO Y MAREAS ===================== -->
+  <section class="block soft" id="clima">
+    <div class="wrap">
+      <p class="eyebrow">Antes de salir al agua</p>
+      <h2 class="h2">Clima, viento y mareas en el Río Negro</h2>
+      <div class="clima-grid">
+        <div class="card">
+          <h3>Viento por hora</h3>
+          <p style="margin:.2rem 0 1rem;color:var(--muted);font-size:.92rem">Pronóstico de Windguru para Viedma. Se
+            carga al llegar acá para no frenar la página.</p>
+          <div class="wg-box" id="windguru">
+            <span class="wg-loading">Cargando pronóstico…</span>
+          </div>
+          <noscript><a class="link-pill" href="https://www.windguru.cz/32498">Ver pronóstico Windguru</a></noscript>
+        </div>
+
+        <div class="card">
+          <h3>Mareas</h3>
+          <div id="mareas-data">
+            <!-- el motor de mareas (abajo en el script) rellena esto -->
+          </div>
+        </div>
+      </div>
+
+      <div class="links-row">
+        <a class="link-pill" href="https://www.meteored.com.ar/tiempo-en_Viedma-America+Sur-Argentina-Rio+Negro-SAVV-1-16866.html" target="_blank" rel="noopener">Pronóstico Viedma (Meteored)</a>
+        <a class="link-pill" href="https://www.windguru.cz/32498" target="_blank" rel="noopener">Windguru completo</a>
+        <a class="link-pill" href="https://tablademareas.com/ar/rio-negro/viedma-rio-negro" target="_blank" rel="noopener">Tabla de mareas Viedma</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERÍA ===================== -->
+  <section class="block" id="galeria">
+    <div class="wrap">
+      <p class="eyebrow">En acción</p>
+      <h2 class="h2">Clases y travesías en el río</h2>
+      <div class="gal" id="galeria-grid">
+        <button type="button" data-i="0"><img src="assets/galeria/g1.webp"
+            alt="Travesía de SUP al atardecer en el Río Negro" loading="lazy"></button>
+        <button type="button" data-i="1"><img src="assets/galeria/g2.webp"
+            alt="Grupo de SUP frente al puente carretero de Viedma" loading="lazy"></button>
+        <button type="button" data-i="2"><img src="assets/galeria/g3.webp" alt="Paddlers sobre el agua calma del río"
+            loading="lazy"></button>
+        <button type="button" data-i="3"><img src="assets/galeria/g4.webp"
+            alt="Equipo de Comarca SUP con trofeo en la costa" loading="lazy"></button>
+        <button type="button" data-i="4"><img src="assets/galeria/g5.webp"
+            alt="Competencia de SUP entre los juncos del Río Negro" loading="lazy"></button>
+        <button type="button" data-i="5"><img src="assets/galeria/g6.webp"
+            alt="Clase grupal de Stand Up Paddle junto a los álamos" loading="lazy"></button>
+        <button type="button" data-i="6"><img src="assets/galeria/g7.webp"
+            alt="Comunidad de Comarca SUP reunida en la orilla" loading="lazy"></button>
+        <button type="button" data-i="7"><img src="assets/galeria/g8.webp" alt="Remada de invierno en el Río Negro"
+            loading="lazy"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lb" id="lb" aria-hidden="true">
+    <button class="lb-btn lb-close" id="lb-close" aria-label="Cerrar">✕</button>
+    <button class="lb-btn lb-prev" id="lb-prev" aria-label="Anterior">‹</button>
+    <img id="lb-img" src="" alt="">
+    <button class="lb-btn lb-next" id="lb-next" aria-label="Siguiente">›</button>
+  </div>
+
+  <!-- ===================== SPOTS ===================== -->
+  <section class="block soft" id="spots">
+    <div class="wrap">
+      <p class="eyebrow">Dónde damos clases</p>
+      <h2 class="h2">Tres spots, dos orillas, un río</h2>
+      <div class="spots-grid">
+        <div class="spot">
+          <span class="tag">Viedma · Río Negro</span>
+          <h3>Escuela Náutica / Albergue Municipal</h3>
+          <p>Costanera de Viedma. Punto de encuentro principal según las condiciones del día.</p>
+          <a class="btn btn-magenta" href="https://maps.app.goo.gl/2mi2NXjwhvco1T1w7" target="_blank"
+            rel="noopener">Cómo llegar</a>
+        </div>
+        <div class="spot">
+          <span class="tag">Patagones · Buenos Aires</span>
+          <h3>Chiringuito Azul / Club Piedra Buena</h3>
+          <p>Entrada al Club Piedra Buena, Carmen de Patagones, sobre la otra orilla del río.</p>
+          <a class="btn btn-magenta" href="https://maps.app.goo.gl/tRvebLpJVrriS4Tc6" target="_blank"
+            rel="noopener">Cómo llegar</a>
+        </div>
+        <div class="spot">
+          <span class="tag">Patagones · Buenos Aires</span>
+          <h3>El Pasillo</h3>
+          <p>Carmen de Patagones. Tiene un boyado para practicar técnica y recorridos.</p>
+          <a class="btn btn-magenta" href="https://www.google.com/maps/search/?api=1&amp;query=-40.791407,-63.022568" target="_blank"
+            rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="map-frame">
+        <!-- Mapa del tramo Viedma–Patagones. Para mostrar los DOS pines exactos en un solo
+           mapa, creá un mapa en Google My Maps con ambos puntos y pegá acá su URL de inserción. -->
+        <iframe title="Mapa de los spots de Comarca SUP en el Río Negro" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=-40.8045,-62.9905&z=14&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== PRÓXIMAS FECHAS (mismo listado que Difusiones Superas) ===================== -->
+  <section class="block" id="eventos">
+    <div class="wrap">
+      <p class="eyebrow">Agenda</p>
+      <h2 class="h2">Próximas fechas de SUP</h2>
+      <div class="ev-lista" id="lista-fechas" aria-live="polite"><p class="ev-vacio">Cargando fechas…</p></div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIOS ===================== -->
+  <section class="block soft" id="testimonios">
+    <div class="wrap">
+      <p class="eyebrow">Lo que dicen</p>
+      <h2 class="h2">Historias del río</h2>
+      <div class="test-grid">
+        <div class="test">
+          <p>Una experiencia muy positiva. Destaco las clases personalizadas y el gran acompañamiento de los
+            instructores. Súper recomendable.</p>
+          <span class="who">María · Viedma</span>
+        </div>
+        <div class="test">
+          <p>Una experiencia sumamente divertida, no solo el deporte en sí, sino también el contacto con la naturaleza,
+            el desafío de aprender algo nuevo, poder lograrlo y la grupalidad.</p>
+          <span class="who">Maite · Viedma</span>
+        </div>
+        <div class="test">
+          <p>Excelente clase. Las indicaciones de la profe muy claras y su acompañamiento en la actividad genera
+            tranquilidad. Una sensación hermosa dentro del agua. Con mucho para trabajar y mejorar para lograr el 100% de
+            confianza. Me encantó 💪</p>
+          <span class="who">Verónica · Viedma</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SPONSORS ===================== -->
+  <section class="block sponsors">
+    <div class="wrap">
+      <p class="eyebrow" style="justify-content:center">Nos acompañan</p>
+      <h2 class="h2">Gracias a quienes hacen posible el río</h2>
+      <div class="logos">
+        <!-- Dejá caer los logos en assets/sponsors/ y reemplazá cada slot por:
+           <div class="sponsor-slot"><img src="assets/sponsors/logo1.webp" alt="Nombre del sponsor"></div> -->
+        <div class="sponsor-slot"><img src="assets/sponsors/ysk.webp" alt="YSK" loading="lazy"></div>
+        <!-- Sin convenio por ahora (se muestran solo sponsors con convenio):
+        <div class="sponsor-slot"><img src="assets/sponsors/nutriapi.webp" alt="Barritas NutriApi" loading="lazy"></div>
+        <div class="sponsor-slot"><img src="assets/sponsors/quenchastre.webp" alt="Quenchastre" loading="lazy"></div>
+        <div class="sponsor-slot"><img src="assets/sponsors/ruta1.webp" alt="Almacén Ruta 1" loading="lazy"></div>
+        -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CIERRE / COMUNIDAD ===================== -->
+  <section class="cierre" id="asociate">
+    <div class="wrap">
+      <h2>El río se cuida entre todos</h2>
+      <p>Comarca SUP es una asociación civil sin fines de lucro (personería jurídica N°&nbsp;4.189). Asociándote sostenés
+        algo concreto: más clases, más travesías, más competencias y costas más limpias en la comarca.</p>
+      <a class="btn btn-ghost" href="https://forms.gle/BrGMkHQw8pHZbFgQ9" target="_blank" rel="noopener">Asociate
+        (formulario)</a>
+      <p class="cierre-wa">¿Dudas sobre la cuota o el alta? Escribinos al <a href="https://wa.me/5492920502680?text=Hola!%20Consulta%20sobre%20socios%20de%20Comarca%20SUP" target="_blank" rel="noopener">WhatsApp de socios (2920 50-2680)</a>.</p>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="#top">COMARCA<b>SUP</b></a>
+          <p style="margin:.8rem 0 0;max-width:320px">Escuela y asociación civil de Stand Up Paddle en Viedma y Carmen
+            de Patagones, sobre el Río Negro.</p>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <a class="foot-link" href="mailto:comarcasup@gmail.com">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5z" />
+            </svg>
+            comarcasup@gmail.com
+          </a>
+          <a class="foot-link" href="https://wa.me/5492920502680?text=Hola!%20Consulta%20sobre%20socios%20de%20Comarca%20SUP">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" />
+            </svg>
+            Socios: +54 9 2920 50-2680
+          </a>
+          <a class="foot-link" href="https://wa.me/5492920404091">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" />
+            </svg>
+            Clases: +54 9 2920 40-4091
+          </a>
+        </div>
+        <div>
+          <h4>Seguinos</h4>
+          <a class="foot-link" href="https://instagram.com/comarca_sup" target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.22 1 .48 1.4.9.4.4.7.8.9 1.4.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.22.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.22-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.22-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 3.1A6.7 6.7 0 1018.7 12 6.7 6.7 0 0012 5.3zm0 11a4.3 4.3 0 114.3-4.3 4.3 4.3 0 01-4.3 4.3zm6.9-11.4a1.57 1.57 0 11-1.6-1.6 1.57 1.57 0 011.6 1.6z" />
+            </svg>
+            @comarca_sup
+          </a>
+          <a class="foot-link" href="https://facebook.com/Comarca_sup" target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0022 12z" />
+            </svg>
+            Comarca SUP
+          </a>
+        </div>
+      </div>
+      <p class="foot-legal">
+        Asociación Civil Comarca SUP · Personería Jurídica N°&nbsp;4.189 (Inspección General de Personas Jurídicas, Provincia
+        de Río Negro).<br>
+        © <span id="year">2026</span> Comarca SUP. Hecho a orillas del Río Negro.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp (clases) -->
+  <a class="wa-sticky" href="https://wa.me/5492920404091?text=Hola!%20Quiero%20sumarme%20a%20las%20clases%20de%20SUP"
+    aria-label="Escribinos por WhatsApp para clases de SUP">
+    <svg class="ico" viewBox="0 0 24 24">
+      <path
+        d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" />
+    </svg>
+  </a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* ---------- Galería / Lightbox ---------- */
+    (function () {
+      const imgs = [...document.querySelectorAll('#galeria-grid img')].map(i => ({ src: i.src, alt: i.alt }));
+      const lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img');
+      let cur = 0;
+      function show(i) { cur = (i + imgs.length) % imgs.length; lbImg.src = imgs[cur].src; lbImg.alt = imgs[cur].alt; }
+      function open(i) { show(i); lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false'); }
+      function close() { lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); }
+      document.querySelectorAll('#galeria-grid button').forEach(b => b.addEventListener('click', () => open(+b.dataset.i)));
+      document.getElementById('lb-close').onclick = close;
+      document.getElementById('lb-next').onclick = () => show(cur + 1);
+      document.getElementById('lb-prev').onclick = () => show(cur - 1);
+      lb.addEventListener('click', e => { if (e.target === lb) close(); });
+      document.addEventListener('keydown', e => {
+        if (!lb.classList.contains('open')) return;
+        if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') show(cur + 1); if (e.key === 'ArrowLeft') show(cur - 1);
+      });
+    })();
+
+    /* ---------- Windguru (carga diferida al hacer scroll) ---------- */
+    (function () {
+      const box = document.getElementById('windguru');
+      let loaded = false;
+      const load = () => {
+        if (loaded) return; loaded = true;
+        const uid = 'wg_fwdg_32498_' + Date.now();
+        box.innerHTML = '<div id="' + uid + '"></div>';
+        const arg = ['s=32498', 'm=100', 'uid=' + uid, 'wj=kmh', 'tj=c', 'waj=m', 'tij=cm', 'odh=0', 'doh=24',
+          'fhours=120', 'hrsm=2', 'vt=forecasts', 'lng=es', 'idbox=0', 'p=WINDSPD,GUST,SMER,TMP,APCP1s'];
+        const s = document.createElement('script');
+        s.src = 'https://www.windguru.cz/js/widget.php?' + arg.join('&');
+        box.appendChild(s);
+      };
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((e) => { e.forEach(x => { if (x.isIntersecting) { load(); io.disconnect(); } }); }, { rootMargin: '200px' });
+        io.observe(box);
+      } else { load(); }
+    })();
+
+    /* ============================================================
+       MAREAS — motor de síntesis armónica (resultado ORIENTATIVO)
+       ------------------------------------------------------------
+       En Viedma–Patagones la marea NO es puramente astronómica: el
+       nivel del río modifica la onda. Por eso, mientras no haya
+       constantes OFICIALES cargadas, mostramos el enlace del SHN en
+       vez de inventar horarios (decisión de seguridad).
+    
+       PARA ACTIVARLO: completá TIDE_CONSTANTS con los valores del
+       puerto de referencia del Río Negro (los entrega el SHN).
+       amp = amplitud en metros · g = fase en grados respecto del
+       epoch indicado · Z0 = nivel medio en metros.
+       ============================================================ */
+    const SHN_URL = 'https://tablademareas.com/ar/rio-negro/viedma-rio-negro';
+
+    const TIDE_SPEEDS = {
+      M2: 28.9841042, S2: 30, N2: 28.4397295, K2: 30.0821373,
+      K1: 15.0410686, O1: 13.9430356, P1: 14.9589314, Q1: 13.3986609
+    };
+
+    const TIDE_CONSTANTS = {
+      Z0: null,                         // p.ej. 3.0  (nivel medio, m)
+      epochUTC: '2026-01-01T00:00:00Z', // referencia de las fases (g)
+      M2: { amp: null, g: null },
+      S2: { amp: null, g: null },
+      N2: { amp: null, g: null },
+      K1: { amp: null, g: null },
+      O1: { amp: null, g: null }
+    };
+
+    function tideHeight(date) {
+      const hrs = (date - new Date(TIDE_CONSTANTS.epochUTC)) / 3.6e6;
+      let h = TIDE_CONSTANTS.Z0;
+      for (const k in TIDE_SPEEDS) {
+        const c = TIDE_CONSTANTS[k];
+        if (!c || c.amp == null || c.g == null) continue;
+        h += c.amp * Math.cos((TIDE_SPEEDS[k] * hrs - c.g) * Math.PI / 180);
+      }
+      return h;
+    }
+    function constantsReady() {
+      if (TIDE_CONSTANTS.Z0 == null) return false;
+      return Object.keys(TIDE_SPEEDS).some(k => TIDE_CONSTANTS[k] && TIDE_CONSTANTS[k].amp != null && TIDE_CONSTANTS[k].g != null);
+    }
+    function renderTides() {
+      const box = document.getElementById('mareas-data');
+      if (!constantsReady()) {
+        box.innerHTML =
+          '<p style="margin:.2rem 0 1rem;color:var(--texto);font-size:.97rem">' +
+          'Acá, la marea depende del río y del mar a la vez. ' +
+          'Consultá los horarios de pleamar y bajamar del día para Viedma:</p>' +
+          '<a class="btn btn-magenta" href="' + SHN_URL + '" target="_blank" rel="noopener">Ver marea en Viedma</a>' +
+          '<p class="tide-flag">Siempre verificá la marea antes de salir al agua.</p>';
+        return;
+      }
+      // Con constantes cargadas: reloj propio de fase + horarios de hoy
+      const now = new Date(), start = new Date(now); start.setHours(0, 0, 0, 0);
+      const step = 5 * 60 * 1000, pts = [];
+      for (let t = 0; t <= 24 * 60; t += 5) { pts.push({ d: new Date(start.getTime() + t * 60 * 1000), h: tideHeight(new Date(start.getTime() + t * 60 * 1000)) }); }
+      const ext = [];
+      for (let i = 1; i < pts.length - 1; i++) {
+        if ((pts[i].h > pts[i - 1].h && pts[i].h >= pts[i + 1].h) || (pts[i].h < pts[i - 1].h && pts[i].h <= pts[i + 1].h)) {
+          ext.push({ tipo: pts[i].h > pts[i - 1].h ? 'Pleamar' : 'Bajamar', d: pts[i].d, h: pts[i].h });
+        }
+      }
+      const fmt = d => d.toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit' });
+
+      // Fase actual: reloj circular propio (no el diseño de terceros — solo el dato es genérico)
+      let prevE = null, nextE = null;
+      for (let i = 0; i < ext.length; i++) {
+        if (ext[i].d <= now) prevE = ext[i];
+        if (ext[i].d > now && !nextE) nextE = ext[i];
+      }
+      let clockHTML = '';
+      if (prevE && nextE) {
+        const frac = Math.min(1, Math.max(0, (now - prevE.d) / (nextE.d - prevE.d)));
+        const subiendo = prevE.tipo === 'Bajamar';
+        const ang = (subiendo ? 180 + frac * 180 : frac * 180) * Math.PI / 180;
+        const R = 62, cx = 100, cy = 100;
+        const nx = (cx + R * Math.sin(ang)).toFixed(1), ny = (cy - R * Math.cos(ang)).toFixed(1);
+        const faltan = nextE.d - now, hrs = Math.floor(faltan / 3.6e6), mins = Math.round((faltan % 3.6e6) / 60000);
+        clockHTML =
+          '<div class="tide-clock"><svg viewBox="0 0 200 200" aria-hidden="true">' +
+          '<path d="M100 170 A70 70 0 0 1 100 30" fill="none" stroke="var(--azul)" stroke-width="8"/>' +
+          '<path d="M100 30 A70 70 0 0 1 100 170" fill="none" stroke="var(--profundo)" stroke-width="8"/>' +
+          '<line x1="100" y1="100" x2="' + nx + '" y2="' + ny + '" stroke="var(--tinta)" stroke-width="3" stroke-linecap="round"/>' +
+          '<circle cx="100" cy="100" r="4" fill="var(--tinta)"/>' +
+          '<text x="100" y="18" text-anchor="middle" class="tide-clock-lbl">Pleamar</text>' +
+          '<text x="100" y="190" text-anchor="middle" class="tide-clock-lbl">Bajamar</text>' +
+          '<text x="14" y="104" text-anchor="start" class="tide-clock-lbl tide-clock-lbl--sub">Subiendo</text>' +
+          '<text x="186" y="104" text-anchor="end" class="tide-clock-lbl tide-clock-lbl--baj">Bajando</text>' +
+          '</svg></div>' +
+          '<p class="tide-status">El nivel del agua está <strong>' + (subiendo ? 'subiendo' : 'bajando') + '</strong> en este momento. La <strong>' + nextE.tipo.toLowerCase() + '</strong> es en ' + (hrs > 0 ? hrs + ' h ' : '') + mins + ' min.</p>';
+      }
+
+      box.innerHTML = clockHTML + '<ul class="tide-list">' + ext.map(e =>
+        '<li><span>' + e.tipo + '</span><b>' + fmt(e.d) + ' · ' + e.h.toFixed(2) + ' m</b></li>').join('') +
+        '</ul><p class="tide-flag">Dato orientativo — verificá la tabla de mareas antes de salir.</p>';
+    }
+    renderTides();
+
+    /* ---------- Hero: fundido entre las dos fotos ---------- */
+    (function () {
+      const rot = document.querySelector('.hero-rot');
+      if (!rot) return;
+      const start = () => { let on = false; setInterval(() => { on = !on; rot.classList.toggle('on', on); }, 7000); };
+      if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
+    })();
+  </script>
+  <script src="calendario.js" defer></script>
+</body>
+
+</html>

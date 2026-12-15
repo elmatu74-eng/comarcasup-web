@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://comarcasup.com.ar/sitemap.xml
