@@ -925,26 +925,6 @@
       }
     }
 
-    /* Hero: fundido entre dos fotos (puente / cartel Viedma) */
-    .hero-rot {
-      position: absolute;
-      inset: 0;
-      background: url('assets/hero2.webp') center/cover no-repeat;
-      opacity: 0;
-      transition: opacity 1.6s ease;
-      z-index: 0
-    }
-
-    .hero-rot.on {
-      opacity: 1
-    }
-
-    @media(prefers-reduced-motion:reduce) {
-      .hero-rot {
-        transition: none
-      }
-    }
-
     /* Clases */
     .clases-grid {
       display: grid;
@@ -1463,7 +1443,6 @@
 
   <!-- ===================== HERO ===================== -->
   <section class="hero" id="top">
-    <div class="hero-rot" aria-hidden="true"></div>
     <div class="wrap">
       <div class="hero-inner">
         <p class="eyebrow">Escuela + asociación civil</p>
@@ -2119,13 +2098,6 @@
     }
     renderTides();
 
-    /* ---------- Hero: fundido entre las dos fotos ---------- */
-    (function () {
-      const rot = document.querySelector('.hero-rot');
-      if (!rot) return;
-      const start = () => { let on = false; setInterval(() => { on = !on; rot.classList.toggle('on', on); }, 7000); };
-      if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
-    })();
   </script>
   <script>
     document.querySelectorAll('.flip-btn').forEach(function (btn) {
