@@ -949,6 +949,176 @@
       color: var(--tinta)
     }
 
+    /* Clases: opciones que abren popup */
+    .clases-h2 {
+      max-width: 820px;
+      margin-bottom: 2rem
+    }
+
+    .opts {
+      list-style: none;
+      margin: .7rem 0 0;
+      padding: 0
+    }
+
+    .opts li + li {
+      margin-top: .45rem
+    }
+
+    .opt {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .8rem;
+      text-align: left;
+      font: inherit;
+      font-weight: 700;
+      color: var(--tinta);
+      background: var(--blanco);
+      border: 1px solid var(--gris);
+      border-radius: var(--radius);
+      padding: .7rem .85rem;
+      cursor: pointer;
+      transition: border-color .15s, color .15s
+    }
+
+    .opt small {
+      display: block;
+      font-weight: 600;
+      font-size: .8rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--muted)
+    }
+
+    .opt i {
+      font-style: normal;
+      font-size: 1.25rem;
+      line-height: 1;
+      color: var(--azul)
+    }
+
+    .opt:hover {
+      border-color: var(--azul);
+      color: var(--profundo)
+    }
+
+    .opt:focus-visible {
+      outline: 3px solid var(--azul);
+      outline-offset: 2px
+    }
+
+    .card-id {
+      background: var(--profundo);
+      border-color: var(--profundo)
+    }
+
+    .card-id h3 {
+      color: #dff2fc
+    }
+
+    .id-lema {
+      font-family: "Bebas Neue", "Open Sans", sans-serif;
+      font-size: 2.4rem;
+      line-height: 1;
+      letter-spacing: .8px;
+      color: #fff;
+      margin: .9rem 0 1rem
+    }
+
+    .id-txt {
+      color: #d6e6ef;
+      margin: 0;
+      line-height: 1.5
+    }
+
+    /* Popup */
+    .pop {
+      width: min(560px, calc(100% - 32px));
+      max-height: calc(100vh - 48px);
+      padding: 0;
+      border: 1px solid var(--gris);
+      border-radius: var(--radius);
+      color: var(--texto);
+      background: var(--blanco);
+      border-top: 5px solid var(--azul)
+    }
+
+    .pop::backdrop {
+      background: rgba(10, 36, 52, .72)
+    }
+
+    .pop-in {
+      position: relative;
+      padding: 1.8rem 1.6rem 1.6rem
+    }
+
+    .pop-kicker {
+      display: block;
+      padding-right: 2.5rem;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 700;
+      font-size: .72rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--profundo);
+      margin-bottom: .5rem
+    }
+
+    .pop h3 {
+      font-size: 2.2rem;
+      margin-bottom: .9rem;
+      padding-right: 2.5rem
+    }
+
+    .pop p {
+      margin: 0 0 .9rem;
+      line-height: 1.6
+    }
+
+    .pop-obj {
+      background: var(--gris-suave);
+      border-left: 3px solid var(--azul);
+      padding: .8rem .95rem;
+      color: var(--tinta)
+    }
+
+    .pop-cta {
+      margin-top: .4rem
+    }
+
+    .pop-x {
+      position: absolute;
+      top: .8rem;
+      right: .8rem;
+      width: 40px;
+      height: 40px;
+      border: 1px solid var(--gris);
+      border-radius: var(--radius);
+      background: var(--blanco);
+      color: var(--tinta);
+      font-size: 1rem;
+      cursor: pointer
+    }
+
+    .pop-x:hover {
+      border-color: var(--azul);
+      color: var(--azul)
+    }
+
+    html.pop-abierto {
+      overflow: hidden
+    }
+
+    .clases-nota b {
+      color: var(--tinta)
+    }
+
+    .clases-nota + .clases-nota--2 {
+      margin-top: -.6rem
+    }
+
     .clases-nota {
       max-width: 720px;
       margin: 1.6rem 0 1.4rem;
@@ -1319,35 +1489,30 @@
   <!-- ===================== CLASES ===================== -->
   <section class="block soft" id="clases">
     <div class="wrap">
-      <p class="eyebrow">Clases</p>
-      <h2 class="h2">Cómo son las clases</h2>
+      <p class="eyebrow">Escuela Comarca SUP</p>
+      <h2 class="h2 clases-h2">Aprendé, disfrutá y descubrí todo lo que podés hacer sobre una tabla de SUP</h2>
       <div class="clases-grid">
         <div class="card">
-          <h3>Horarios</h3>
-          <ul class="lista">
-            <li><b>Lunes, miércoles y viernes:</b> 16 a 19 h</li>
-            <li><b>Martes y jueves:</b> 13 a 19 h</li>
-            <li><b>Sábados:</b> 9 a 18 h</li>
-            <li><b>Verano:</b> activos de diciembre a marzo</li>
-            <li><b>Duración:</b> 75 minutos por clase</li>
-          </ul>
-        </div>
-        <div class="card">
           <h3>Modalidades</h3>
-          <ul class="lista">
-            <li>Clases individuales</li>
-            <li>Clases grupales</li>
-            <li>Pack de 4 clases</li>
-            <li>Pack de 8 clases</li>
+          <ul class="opts">
+            <li><button type="button" class="opt" data-pop="pop-personalizada" aria-haspopup="dialog"><span>Clase personalizada</span><i aria-hidden="true">+</i></button></li>
+            <li><button type="button" class="opt" data-pop="pop-grupal" aria-haspopup="dialog"><span>Clase grupal</span><i aria-hidden="true">+</i></button></li>
+            <li><button type="button" class="opt" data-pop="pop-pack4" aria-haspopup="dialog"><span>Pack de 4 clases</span><i aria-hidden="true">+</i></button></li>
+            <li><button type="button" class="opt" data-pop="pop-pack8" aria-haspopup="dialog"><span>Pack de 8 clases</span><i aria-hidden="true">+</i></button></li>
           </ul>
         </div>
         <div class="card">
-          <h3>Niveles</h3>
-          <ul class="lista">
-            <li><b>Inicial:</b> desde cero</li>
-            <li><b>Intermedio</b></li>
-            <li><b>Avanzado</b></li>
+          <h3>Niveles de formación</h3>
+          <ul class="opts">
+            <li><button type="button" class="opt" data-pop="pop-inicial" aria-haspopup="dialog"><span>Inicial<small>Aprender</small></span><i aria-hidden="true">+</i></button></li>
+            <li><button type="button" class="opt" data-pop="pop-intermedio" aria-haspopup="dialog"><span>Intermedio<small>Controlar</small></span><i aria-hidden="true">+</i></button></li>
+            <li><button type="button" class="opt" data-pop="pop-avanzado" aria-haspopup="dialog"><span>Avanzado<small>Entrenar</small></span><i aria-hidden="true">+</i></button></li>
           </ul>
+        </div>
+        <div class="card card-id">
+          <h3>Nuestra propuesta</h3>
+          <p class="id-lema">Aprender.<br>Controlar.<br>Entrenar.</p>
+          <p class="id-txt">Tres etapas para disfrutar del agua, ganar autonomía y descubrir tu potencial sobre la tabla.</p>
         </div>
         <div class="card">
           <h3>Qué incluye</h3>
@@ -1357,16 +1522,112 @@
             <li>Seguro de accidentes personales</li>
             <li>Grupos de hasta 10 personas</li>
             <li>Edad mínima: 12 años</li>
+            <li><b>Horarios a convenir</b></li>
           </ul>
         </div>
       </div>
-      <p class="clases-nota">El precio y el lugar de la clase los coordinamos por WhatsApp: el punto de encuentro se define según el viento y la marea del día. Aceptamos efectivo, Mercado Pago y transferencia.</p>
+      <p class="clases-nota"><b>Franjas habituales:</b> lunes, miércoles y viernes de 16 a 19 h; martes y jueves de 13 a 19 h; sábados de 9 a 18 h. Activos todo el verano, de diciembre a marzo. Cada clase dura 75 minutos.</p>
+      <p class="clases-nota clases-nota--2">El precio y el lugar de la clase los coordinamos por WhatsApp: el punto de encuentro se define según el viento y la marea del día. Aceptamos efectivo, Mercado Pago y transferencia.</p>
       <a class="btn btn-wa" href="https://wa.me/5492920404091?text=Hola!%20Quiero%20sumarme%20a%20las%20clases%20de%20SUP" target="_blank" rel="noopener">
         <svg class="ico" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" /></svg>
         Consultar por WhatsApp
       </a>
     </div>
   </section>
+
+  <!-- Popups de clases -->
+    <dialog class="pop" id="pop-personalizada" aria-labelledby="pop-personalizada-t">
+      <div class="pop-in">
+        <button type="button" class="pop-x" data-close aria-label="Cerrar">✕</button>
+        <span class="pop-kicker">Modalidad</span>
+        <h3 id="pop-personalizada-t">Clase personalizada</h3>
+        <p>Tu primer encuentro con el SUP, a tu ritmo. Conocemos el equipo, aprendemos aspectos básicos de seguridad y nos familiarizamos con el agua. Paso a paso, ganamos confianza hasta animarnos a remar de pie.</p>
+        <a class="btn btn-wa pop-cta" href="https://wa.me/5492920404091?text=Hola%21%20Quiero%20consultar%20por%20una%20clase%20personalizada%20de%20SUP" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" /></svg>
+          Consultar
+        </a>
+      </div>
+    </dialog>
+    <dialog class="pop" id="pop-grupal" aria-labelledby="pop-grupal-t">
+      <div class="pop-in">
+        <button type="button" class="pop-x" data-close aria-label="Cerrar">✕</button>
+        <span class="pop-kicker">Modalidad</span>
+        <h3 id="pop-grupal-t">Clase grupal</h3>
+        <p>Aprender acompañado siempre suma. Una propuesta para compartir, divertirse, ganar confianza y dar los primeros pasos en el SUP junto a otras personas.</p>
+        <a class="btn btn-wa pop-cta" href="https://wa.me/5492920404091?text=Hola%21%20Quiero%20consultar%20por%20una%20clase%20grupal%20de%20SUP" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" /></svg>
+          Consultar
+        </a>
+      </div>
+    </dialog>
+    <dialog class="pop" id="pop-pack4" aria-labelledby="pop-pack4-t">
+      <div class="pop-in">
+        <button type="button" class="pop-x" data-close aria-label="Cerrar">✕</button>
+        <span class="pop-kicker">Modalidad</span>
+        <h3 id="pop-pack4-t">Pack de 4 clases</h3>
+        <p>Se puede hacer en cualquier nivel: inicial, intermedio o avanzado.</p>
+        <p class="pop-obj"><b>Objetivo:</b> Ganar seguridad y control. Nos familiarizamos con el entorno acuático, mejoramos el equilibrio, aprendemos a controlar la dirección de la tabla y trabajamos una remada cada vez más efectiva y fluida.</p>
+        <a class="btn btn-wa pop-cta" href="https://wa.me/5492920404091?text=Hola%21%20Quiero%20consultar%20por%20el%20pack%20de%204%20clases%20de%20SUP" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" /></svg>
+          Consultar
+        </a>
+      </div>
+    </dialog>
+    <dialog class="pop" id="pop-pack8" aria-labelledby="pop-pack8-t">
+      <div class="pop-in">
+        <button type="button" class="pop-x" data-close aria-label="Cerrar">✕</button>
+        <span class="pop-kicker">Modalidad</span>
+        <h3 id="pop-pack8-t">Pack de 8 clases</h3>
+        <p>Se puede hacer en cualquier nivel: inicial, intermedio o avanzado.</p>
+        <p class="pop-obj"><b>Objetivo:</b> Alcanzar mayor autonomía. Aprendemos a planificar recorridos, interpretar las condiciones del entorno, gestionar el viento y las corrientes, resolver situaciones imprevistas y administrar nuestra energía. La idea es que puedas disfrutar de salidas individuales o grupales con mayor seguridad y confianza.</p>
+        <a class="btn btn-wa pop-cta" href="https://wa.me/5492920404091?text=Hola%21%20Quiero%20consultar%20por%20el%20pack%20de%208%20clases%20de%20SUP" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" /></svg>
+          Consultar
+        </a>
+      </div>
+    </dialog>
+    <dialog class="pop" id="pop-inicial" aria-labelledby="pop-inicial-t">
+      <div class="pop-in">
+        <button type="button" class="pop-x" data-close aria-label="Cerrar">✕</button>
+        <span class="pop-kicker">Nivel inicial · 8 clases</span>
+        <h3 id="pop-inicial-t">Aprender</h3>
+        <p>¿Nunca practicaste SUP? ¿Remás por tu cuenta y querés incorporar nuevas herramientas? Este nivel es para vos.</p>
+        <p>Aprendemos a reconocer y preparar el equipo, ganar estabilidad, remar, girar, manejar el viento y aplicar pautas básicas de seguridad y autorescate.</p>
+        <p class="pop-obj"><b>Objetivo:</b> Desenvolverte de manera segura y autónoma en condiciones acordes a tu nivel.</p>
+        <a class="btn btn-wa pop-cta" href="https://wa.me/5492920404091?text=Hola%21%20Quiero%20consultar%20por%20el%20nivel%20inicial%20de%20SUP" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" /></svg>
+          Consultar
+        </a>
+      </div>
+    </dialog>
+    <dialog class="pop" id="pop-intermedio" aria-labelledby="pop-intermedio-t">
+      <div class="pop-in">
+        <button type="button" class="pop-x" data-close aria-label="Cerrar">✕</button>
+        <span class="pop-kicker">Nivel intermedio · 4 clases</span>
+        <h3 id="pop-intermedio-t">Controlar</h3>
+        <p>Si ya remás y querés mejorar, este es el siguiente paso.</p>
+        <p>Trabajamos la técnica, la cadencia, los giros, el control de la trayectoria y la adaptación a diferentes tablas y condiciones de navegación. También incorporamos lectura de corrientes y navegación en grupo.</p>
+        <p class="pop-obj"><b>Objetivo:</b> Lograr una remada más eficiente, controlar la tabla y desenvolverte con mayor solvencia en recorridos y situaciones diversas.</p>
+        <a class="btn btn-wa pop-cta" href="https://wa.me/5492920404091?text=Hola%21%20Quiero%20consultar%20por%20el%20nivel%20intermedio%20de%20SUP" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" /></svg>
+          Consultar
+        </a>
+      </div>
+    </dialog>
+    <dialog class="pop" id="pop-avanzado" aria-labelledby="pop-avanzado-t">
+      <div class="pop-in">
+        <button type="button" class="pop-x" data-close aria-label="Cerrar">✕</button>
+        <span class="pop-kicker">Intensivo / avanzado · formación constante</span>
+        <h3 id="pop-avanzado-t">Entrenar</h3>
+        <p>¿Querés llevar tu SUP a otro nivel? Si te interesa el entrenamiento deportivo y proyectás participar en competencias, este es tu espacio.</p>
+        <p>Desarrollamos técnica avanzada, velocidad, potencia y resistencia. Trabajamos maniobras, estrategias de carrera, administración del esfuerzo y preparación para distintas modalidades: velocidad, circuitos técnicos y larga distancia.</p>
+        <p class="pop-obj"><b>Objetivo:</b> Desarrollar tus capacidades deportivas y construir una preparación progresiva orientada al rendimiento y la competencia.</p>
+        <a class="btn btn-wa pop-cta" href="https://wa.me/5492920404091?text=Hola%21%20Quiero%20consultar%20por%20el%20nivel%20avanzado%20%2F%20entrenamiento%20de%20SUP" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.979z" /></svg>
+          Consultar
+        </a>
+      </div>
+    </dialog>
 
   <!-- ===================== EQUIPO ===================== -->
   <section class="block" id="equipo">
@@ -1856,6 +2117,29 @@
         card.querySelector('.flip-back').setAttribute('aria-hidden', abierto ? 'false' : 'true');
       });
     });
+  </script>
+  <script>
+    (function () {
+      var ultimo = null;
+      document.querySelectorAll('[data-pop]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var d = document.getElementById(b.dataset.pop);
+          if (!d || typeof d.showModal !== 'function') return;
+          ultimo = b;
+          d.showModal();
+          document.documentElement.classList.add('pop-abierto');
+        });
+      });
+      document.querySelectorAll('dialog.pop').forEach(function (d) {
+        d.addEventListener('click', function (e) {
+          if (e.target === d || e.target.closest('[data-close]')) d.close();
+        });
+        d.addEventListener('close', function () {
+          document.documentElement.classList.remove('pop-abierto');
+          if (ultimo) ultimo.focus();
+        });
+      });
+    })();
   </script>
   <script src="calendario.js" defer></script>
 </body>
