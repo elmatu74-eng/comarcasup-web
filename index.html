@@ -1389,6 +1389,50 @@
       color: var(--muted)
     }
 
+    /* Fecha destacada de Comarca SUP (flyer + inscripción) */
+    .ev-destacado {
+      display: grid;
+      grid-template-columns: minmax(0, 300px) minmax(0, 420px);
+      justify-content: center;
+      align-items: center;
+      gap: clamp(1.2rem, 3vw, 2.2rem);
+      margin: 0 auto clamp(1.6rem, 3vw, 2.4rem)
+    }
+
+    .ev-destacado[hidden] {
+      display: none
+    }
+
+    .ev-destacado img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: var(--radius);
+      box-shadow: 0 10px 30px rgba(13, 74, 107, .18)
+    }
+
+    .ev-destacado h3 {
+      font-size: clamp(1.7rem, 4vw, 2.2rem);
+      margin: .2rem 0 .6rem
+    }
+
+    .ev-destacado ul {
+      margin: 0 0 1.3rem;
+      padding-left: 1.1rem;
+      color: var(--texto)
+    }
+
+    .ev-destacado li {
+      margin-bottom: .35rem
+    }
+
+    @media(max-width:700px) {
+      .ev-destacado {
+        grid-template-columns: minmax(0, 320px);
+        text-align: left
+      }
+    }
+
     .cierre .cierre-wa {
       margin: 1.6rem auto 0;
       font-size: .98rem
@@ -1838,6 +1882,20 @@
     <div class="wrap">
       <p class="eyebrow">Agenda</p>
       <h2 class="h2">Próximas fechas de SUP</h2>
+      <article class="ev-destacado" data-hasta="2026-12-19">
+        <img src="assets/eventos/travesia-supera-2026-12-19.webp" width="640" height="1138" loading="lazy" alt="Flyer de la Travesía Supera San Javier / Patagones, sábado 19 de diciembre, 25 km, organiza Comarca SUP">
+        <div>
+          <p class="eyebrow">Sábado 19 de diciembre</p>
+          <h3>Travesía Supera San Javier / Patagones</h3>
+          <ul>
+            <li>25 km remando el Río Negro.</li>
+            <li>8:00 h reunión general (puntual) en el Club Patagonia Rema, San Javier.</li>
+            <li>13:30 h llegada aproximada a El Malecón, Carmen de Patagones.</li>
+            <li>Nivel requerido: intermedio o avanzado.</li>
+          </ul>
+          <a class="btn btn-magenta" href="https://forms.gle/hLDkSYDhC7hUxt5W7" target="_blank" rel="noopener">Inscribirme</a>
+        </div>
+      </article>
       <div class="ev-lista" id="lista-fechas" aria-live="polite"><p class="ev-vacio">Cargando fechas…</p></div>
     </div>
   </section>

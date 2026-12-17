@@ -2,6 +2,14 @@
    Lee el mismo listado que Difusiones Superas (una sola fuente) y arma las
    tarjetas dentro de <div id="lista-fechas">. Oculta solas las fechas pasadas. */
 (function () {
+  /* Fechas propias destacadas: se ocultan solas al día siguiente de data-hasta */
+  var h0 = new Date(); h0.setHours(0, 0, 0, 0);
+  Array.prototype.forEach.call(document.querySelectorAll('[data-hasta]'), function (n) {
+    var p = n.getAttribute('data-hasta').split('-');
+    if (new Date(+p[0], +p[1] - 1, +p[2]) < h0) n.hidden = true;
+  });
+})();
+(function () {
   var FUENTE = 'https://difusionessuperas.netlify.app/';
   var cont = document.getElementById('lista-fechas');
   if (!cont) return;
