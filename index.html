@@ -423,12 +423,139 @@
       aspect-ratio: 4/3
     }
 
-    /* Clima */
+    /* Clima, viento y mareas */
+    .clima-fecha {
+      margin: -1.1rem 0 1.4rem;
+      color: var(--texto);
+      font-size: 1.05rem
+    }
     .clima-grid {
       display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: 1.4rem;
-      align-items: start
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.2rem
+    }
+    .cl-card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      background: var(--blanco);
+      border: 1px solid #cfdbe2;
+      border-radius: var(--radius);
+      overflow: hidden
+    }
+    .cl-card--full { grid-column: 1 / -1 }
+    .cl-head {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      padding: .7rem 1rem;
+      background: var(--profundo);
+      color: #fff
+    }
+    .cl-head svg { flex: none; width: 30px; height: 30px }
+    .cl-head h3 { color: #fff; font-size: 1.6rem; line-height: 1 }
+    .cl-head span { margin-left: auto; font-size: .85rem; font-weight: 700; text-align: right }
+    .cl-body { flex: 1; display: flex; flex-direction: column; padding: 1rem }
+    .cl-datos {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 190px
+    }
+    .cl-msg { margin: 0; text-align: center; font-size: .95rem }
+    .cl-link {
+      align-self: flex-start;
+      margin-top: .7rem;
+      padding: .35rem 0;
+      color: #006fa3;
+      font-weight: 700;
+      font-size: .95rem;
+      text-decoration: none
+    }
+    .cl-link:hover { text-decoration: underline }
+    .cl-viento {
+      width: 100%;
+      table-layout: fixed;
+      border-collapse: collapse;
+      color: var(--tinta);
+      font-variant-numeric: tabular-nums
+    }
+    .cl-viento th,
+    .cl-viento td {
+      border: 1px solid var(--gris);
+      padding: .42rem .1rem;
+      text-align: center;
+      font-size: 1rem;
+      line-height: 1.25
+    }
+    .cl-viento thead th { background: var(--gris-suave); font-size: .92rem }
+    .cl-viento tr > :first-child {
+      width: 27%;
+      padding-left: .55rem;
+      text-align: left;
+      font-size: .88rem;
+      font-weight: 600;
+      background: var(--gris-suave)
+    }
+    .cl-viento small { font-size: .76rem; font-weight: 400 }
+    .cl-viento td b { font-size: 1.08rem }
+    .cl-viento td svg { display: block; width: 19px; height: 19px; margin: 0 auto .1rem }
+    .cl-viento .v0 { background: #dff3e6 }
+    .cl-viento .v1 { background: #b4e4bb }
+    .cl-viento .v2 { background: #ffe88a }
+    .cl-viento .v3 { background: #ffcb74 }
+    .cl-viento .v4 { background: #ffa98c }
+    .cl-horas {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      text-align: center;
+      color: var(--tinta)
+    }
+    .cl-horas li { padding: .3rem .1rem; line-height: 1.35 }
+    .cl-horas li + li { border-left: 1px solid #cfdbe2 }
+    .cl-horas .hora { display: block; font-weight: 700; font-size: .95rem }
+    .cl-horas svg { display: block; width: 52px; height: 52px; margin: .5rem auto }
+    .cl-horas .temp { display: block; font-size: 1.45rem; font-weight: 800 }
+    .cl-horas .lluvia { display: block; color: #006fa3; font-size: .9rem; font-weight: 700 }
+    .cl-nota { margin: .8rem 0 0; text-align: center; font-size: .84rem }
+    .cl-marea {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem 2rem;
+      color: var(--tinta)
+    }
+    .cl-marea p { margin: 0 }
+    .cl-marea .btn { flex: none }
+    .cl-aviso {
+      display: flex;
+      align-items: center;
+      gap: .9rem;
+      margin-top: 1.2rem;
+      padding: .9rem 1rem;
+      border-radius: var(--radius);
+      background: #d8eef9;
+      color: var(--tinta);
+      line-height: 1.4
+    }
+    .cl-aviso svg { flex: none; width: 38px; height: 38px }
+    .cl-aviso p { margin: 0; font-size: .95rem }
+    .cl-fuentes { margin: .8rem 0 0; font-size: .8rem; line-height: 1.5 }
+    .cl-fuentes a { color: #006fa3 }
+    @media(max-width:860px) {
+      .clima-grid { grid-template-columns: minmax(0, 1fr) }
+      .cl-marea { flex-direction: column; align-items: flex-start }
+    }
+    @media(max-width:480px) {
+      .cl-body { padding: .8rem .6rem }
+      .cl-viento tr > :first-child { padding-left: .35rem; font-size: .8rem }
+      .cl-viento small { display: block }
+      .cl-horas svg { width: 40px; height: 40px }
+      .cl-horas .temp { font-size: 1.2rem }
     }
 
     .card {
@@ -442,87 +569,6 @@
       font-size: 1.6rem;
       margin-bottom: .3rem;
       color: var(--profundo)
-    }
-
-    .wg-box {
-      min-height: 180px;
-      display: flex;
-      align-items: center;
-      justify-content: center
-    }
-
-    .wg-loading {
-      color: var(--muted);
-      font-size: .92rem
-    }
-
-    .tide-list {
-      list-style: none;
-      margin: .6rem 0 0;
-      padding: 0
-    }
-
-    .tide-list li {
-      display: flex;
-      justify-content: space-between;
-      padding: .6rem 0;
-      border-bottom: 1px solid var(--gris);
-      font-size: 1.02rem
-    }
-
-    .tide-list li b {
-      font-family: "Open Sans", sans-serif;
-      color: var(--tinta)
-    }
-
-    .tide-clock {
-      display: flex;
-      justify-content: center;
-      margin: .2rem 0 .9rem
-    }
-
-    .tide-clock svg {
-      width: 170px;
-      height: 170px
-    }
-
-    .tide-clock-lbl {
-      font-family: "Open Sans", sans-serif;
-      font-weight: 700;
-      font-size: 11px;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      fill: var(--muted)
-    }
-
-    .tide-clock-lbl--sub {
-      fill: var(--azul)
-    }
-
-    .tide-clock-lbl--baj {
-      fill: var(--profundo)
-    }
-
-    .tide-status {
-      font-size: .95rem;
-      color: var(--texto);
-      margin: 0 0 .9rem;
-      text-align: center
-    }
-
-    .tide-status strong {
-      color: var(--tinta)
-    }
-
-    .tide-flag {
-      display: inline-block;
-      margin-top: .75rem;
-      font-size: .78rem;
-      font-weight: 700;
-      color: var(--profundo);
-      background: var(--gris-suave);
-      border-radius: 2px;
-      padding: .4rem .65rem
     }
 
     .links-row {
@@ -896,8 +942,7 @@
 
     @media(max-width:860px) {
 
-      .nosotros-grid,
-      .clima-grid {
+      .nosotros-grid {
         grid-template-columns: 1fr
       }
 
@@ -1801,30 +1846,51 @@
     <div class="wrap">
       <p class="eyebrow">Antes de salir al agua</p>
       <h2 class="h2">Clima, viento y mareas en el Río Negro</h2>
+      <p class="clima-fecha"><span id="clima-fecha"></span>Viedma y Carmen de Patagones</p>
       <div class="clima-grid">
-        <div class="card">
-          <h3>Viento por hora</h3>
-          <p style="margin:.2rem 0 1rem;color:var(--muted);font-size:.92rem">Pronóstico de Windguru para Viedma. Se
-            carga al llegar acá para no frenar la página.</p>
-          <div class="wg-box" id="windguru">
-            <span class="wg-loading">Cargando pronóstico…</span>
+        <div class="cl-card">
+          <div class="cl-head">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 12h15a4 4 0 1 0-4-4M3 17h22a4 4 0 1 1-4 4M3 22h10a3.5 3.5 0 1 1-3.5 3.5"/></svg>
+            <h3>Viento</h3>
+            <span class="cl-dia"></span>
           </div>
-          <noscript><a class="link-pill" href="https://www.windguru.cz/32498">Ver pronóstico Windguru</a></noscript>
+          <div class="cl-body">
+            <div class="cl-datos" id="viento-data" aria-live="polite"><p class="cl-msg">Cargando pronóstico…</p></div>
+            <a class="cl-link" href="https://www.windguru.cz/32498" target="_blank" rel="noopener">Ver pronóstico completo en Windguru</a>
+          </div>
         </div>
 
-        <div class="card">
-          <h3>Mareas</h3>
-          <div id="mareas-data">
-            <!-- el motor de mareas (abajo en el script) rellena esto -->
+        <div class="cl-card">
+          <div class="cl-head">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="16" r="6"/><path d="M16 3v3M16 26v3M3 16h3M26 16h3M6.8 6.8l2.1 2.1M23.1 23.1l2.1 2.1M6.8 25.2l2.1-2.1M23.1 8.9l2.1-2.1"/></svg>
+            <h3>Clima</h3>
+            <span class="cl-dia"></span>
+          </div>
+          <div class="cl-body">
+            <div class="cl-datos" id="clima-data" aria-live="polite"><p class="cl-msg">Cargando pronóstico…</p></div>
+            <a class="cl-link" href="https://www.meteored.com.ar/tiempo-en_Viedma-America+Sur-Argentina-Rio+Negro-SAVV-1-16866.html" target="_blank" rel="noopener">Ver pronóstico completo en Meteored</a>
+          </div>
+        </div>
+
+        <div class="cl-card cl-card--full">
+          <div class="cl-head">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 10c4.3-4 8.7 4 13 0s8.7 4 13 0M3 17c4.3-4 8.7 4 13 0s8.7 4 13 0M3 24c4.3-4 8.7 4 13 0s8.7 4 13 0"/></svg>
+            <h3>Mareas</h3>
+          </div>
+          <div class="cl-body">
+            <div class="cl-marea">
+              <p>Acá, la marea depende del río y del mar a la vez. <b>Horarios de referencia: en el río pueden variar una hora o más.</b></p>
+              <a class="btn btn-magenta" href="https://tablademareas.com/ar/rio-negro/viedma-rio-negro" target="_blank" rel="noopener">Ver marea en Viedma</a>
+            </div>
           </div>
         </div>
       </div>
 
-      <div class="links-row">
-        <a class="link-pill" href="https://www.meteored.com.ar/tiempo-en_Viedma-America+Sur-Argentina-Rio+Negro-SAVV-1-16866.html" target="_blank" rel="noopener">Pronóstico Viedma (Meteored)</a>
-        <a class="link-pill" href="https://www.windguru.cz/32498" target="_blank" rel="noopener">Windguru completo</a>
-        <a class="link-pill" href="https://tablademareas.com/ar/rio-negro/viedma-rio-negro" target="_blank" rel="noopener">Tabla de mareas Viedma</a>
+      <div class="cl-aviso">
+        <svg viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="#0d4a6b"/><path d="M19 9v13" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="19" cy="28.5" r="2.4" fill="#fff"/></svg>
+        <p><b>Antes de remar.</b> Consultá siempre las condiciones meteorológicas, el viento y el estado del río. El viento y el caudal pueden adelantar, atrasar o cambiar la altura de la marea.</p>
       </div>
+      <p class="cl-fuentes">Viento y clima: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (<a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>), valores redondeados.</p>
     </div>
   </section>
 
@@ -2080,126 +2146,68 @@
       });
     })();
 
-    /* ---------- Windguru (carga diferida al hacer scroll) ---------- */
+    /* ---------- Viento y clima (Open-Meteo) ----------
+       Horas siempre en hora argentina (UTC-3). */
     (function () {
-      const box = document.getElementById('windguru');
-      let loaded = false;
-      const load = () => {
-        if (loaded) return; loaded = true;
-        const uid = 'wg_fwdg_32498_' + Date.now();
-        box.innerHTML = '<div id="' + uid + '"></div>';
-        const arg = ['s=32498', 'm=100', 'uid=' + uid, 'wj=kmh', 'tj=c', 'waj=m', 'tij=cm', 'odh=0', 'doh=24',
-          'fhours=120', 'hrsm=2', 'vt=forecasts', 'lng=es', 'idbox=0', 'p=WINDSPD,GUST,SMER,TMP,APCP1s'];
-        const s = document.createElement('script');
-        s.src = 'https://www.windguru.cz/js/widget.php?' + arg.join('&');
-        box.appendChild(s);
-      };
+      const DIA = 864e5, AR = -108e5;
+      const $ = id => document.getElementById(id);
+      const DIAS = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
+      const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+      const hoy = new Date(Date.now() + AR);
+      $('clima-fecha').textContent = DIAS[hoy.getUTCDay()] + ' ' + hoy.getUTCDate() + ' de ' + MESES[hoy.getUTCMonth()] + ' · ';
+
+      const API = 'https://api.open-meteo.com/v1/forecast?latitude=-40.81&longitude=-62.99' +
+        '&hourly=temperature_2m,precipitation_probability,weather_code,is_day,wind_speed_10m,wind_gusts_10m,wind_direction_10m' +
+        '&timezone=America%2FArgentina%2FBuenos_Aires&forecast_days=2&wind_speed_unit=kmh';
+      const ROSA = ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'];
+      const tono = v => v < 10 ? 0 : v < 20 ? 1 : v < 30 ? 2 : v < 40 ? 3 : 4;
+      const SOL = '<g stroke="#f5a300" stroke-width="3" stroke-linecap="round"><circle cx="24" cy="24" r="9" fill="#f5a300"/><path d="M24 5v5M24 38v5M5 24h5M38 24h5M10.6 10.6l3.5 3.5M33.9 33.9l3.5 3.5M10.6 37.4l3.5-3.5M33.9 14.1l3.5-3.5"/></g>';
+      const LUNA = '<path d="M36 29A15 15 0 0 1 19 11a15 15 0 1 0 17 18z" fill="#0d4a6b"/>';
+      const NUBE = '<path d="M15 38a8 8 0 0 1 0-16 11 11 0 0 1 21-1 8.5 8.5 0 0 1 0 17z" fill="#8fb4c8"/>';
+      const chica = x => '<g transform="translate(-3 -3) scale(.72)">' + x + '</g>';
+      const trazo = (d, c) => '<g transform="translate(0 -8)">' + NUBE + '</g><path d="' + d + '" stroke="' + c + '" stroke-width="3" stroke-linecap="round" fill="none"/>';
+      function cielo(c, dia) {
+        if (c === 0) return ['Despejado', dia ? SOL : LUNA];
+        if (c <= 2) return [c === 1 ? 'Mayormente despejado' : 'Parcialmente nublado', chica(dia ? SOL : LUNA) + NUBE];
+        if (c === 3) return ['Nublado', NUBE];
+        if (c <= 48) return ['Niebla', trazo('M10 36h28M14 42h20', '#7a868e')];
+        if ((c >= 71 && c <= 77) || c === 85 || c === 86) return ['Nieve', trazo('M16 37v.1M24 41v.1M32 37v.1', '#009ee3')];
+        if (c >= 95) return ['Tormenta', trazo('M26 32l-5 6h6l-4 6', '#e08a00')];
+        return ['Lluvia', trazo('M16 35l-2 6M25 35l-2 6M34 35l-2 6', '#009ee3')];
+      }
+      function pintar(h) {
+        const loc = Date.now() + AR, manana = new Date(loc).getUTCHours() >= 21;   // desde las 21 h, muestra mañana
+        const dia = new Date(loc + (manana ? DIA : 0)).toISOString().slice(0, 10);
+        const en = hora => {
+          const i = h.time.indexOf(dia + 'T' + hora + ':00');
+          if (i < 0) throw new Error('hora sin datos');
+          const n = k => { if (typeof h[k][i] !== 'number') throw new Error(k); return Math.round(h[k][i]); };
+          return { hora, v: n('wind_speed_10m'), r: n('wind_gusts_10m'), d: n('wind_direction_10m'), t: n('temperature_2m'), p: n('precipitation_probability'), c: n('weather_code'), s: n('is_day') };
+        };
+        const V = ['06', '09', '12', '15', '18', '21'].map(en), C = ['08', '11', '14', '17', '20'].map(en);
+        const fila = (t, f) => '<tr><th scope="row">' + t + '</th>' + V.map(f).join('') + '</tr>';
+        $('viento-data').innerHTML = '<table class="cl-viento"><thead><tr><th scope="col">Hora</th>' + V.map(x => '<th scope="col">' + x.hora + 'h</th>').join('') + '</tr></thead><tbody>' +
+          fila('Viento <small>(km/h)</small>', x => '<td class="v' + tono(x.v) + '"><b>' + x.v + '</b></td>') +
+          fila('Ráfagas <small>(km/h)</small>', x => '<td class="v' + tono(x.r) + '"><b>' + x.r + '</b></td>') +
+          fila('Viene del', x => '<td><svg viewBox="0 0 20 20" aria-hidden="true"><path transform="rotate(' + (x.d + 180) + ' 10 10)" d="M10 18V3M4.5 8.5L10 3l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' + ROSA[Math.round(x.d / 45) % 8] + '</td>') +
+          fila('Temp. <small>(°C)</small>', x => '<td>' + x.t + '°</td>') + '</tbody></table>';
+        $('clima-data').innerHTML = '<ul class="cl-horas">' + C.map(x => {
+          const k = cielo(x.c, x.s);
+          return '<li><span class="hora">' + x.hora + ':00</span><svg viewBox="0 0 48 48" role="img" aria-label="' + k[0] + '">' + k[1] + '</svg><span class="temp">' + x.t + '°C</span><span class="lluvia">' + x.p + '%</span></li>';
+        }).join('') + '</ul><p class="cl-nota">El porcentaje es la probabilidad de lluvia.</p>';
+        document.querySelectorAll('.cl-dia').forEach(e => { e.textContent = manana ? 'Mañana' : 'Hoy'; });
+      }
+      function cargar() {
+        fetch(API).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(j => pintar(j.hourly)).catch(() => {
+          ['viento-data', 'clima-data'].forEach(id => { $(id).innerHTML = '<p class="cl-msg">No pudimos cargar el pronóstico. Consultalo en el enlace de abajo.</p>'; });
+        });
+      }
+      // Se pide recién al acercarse a la sección, para no frenar la página
       if ('IntersectionObserver' in window) {
-        const io = new IntersectionObserver((e) => { e.forEach(x => { if (x.isIntersecting) { load(); io.disconnect(); } }); }, { rootMargin: '200px' });
-        io.observe(box);
-      } else { load(); }
+        const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { io.disconnect(); cargar(); } }, { rootMargin: '300px' });
+        io.observe($('clima'));
+      } else cargar();
     })();
-
-    /* ============================================================
-       MAREAS — motor de síntesis armónica (resultado ORIENTATIVO)
-       ------------------------------------------------------------
-       En Viedma–Patagones la marea NO es puramente astronómica: el
-       nivel del río modifica la onda. Por eso, mientras no haya
-       constantes OFICIALES cargadas, mostramos el enlace del SHN en
-       vez de inventar horarios (decisión de seguridad).
-    
-       PARA ACTIVARLO: completá TIDE_CONSTANTS con los valores del
-       puerto de referencia del Río Negro (los entrega el SHN).
-       amp = amplitud en metros · g = fase en grados respecto del
-       epoch indicado · Z0 = nivel medio en metros.
-       ============================================================ */
-    const SHN_URL = 'https://tablademareas.com/ar/rio-negro/viedma-rio-negro';
-
-    const TIDE_SPEEDS = {
-      M2: 28.9841042, S2: 30, N2: 28.4397295, K2: 30.0821373,
-      K1: 15.0410686, O1: 13.9430356, P1: 14.9589314, Q1: 13.3986609
-    };
-
-    const TIDE_CONSTANTS = {
-      Z0: null,                         // p.ej. 3.0  (nivel medio, m)
-      epochUTC: '2026-01-01T00:00:00Z', // referencia de las fases (g)
-      M2: { amp: null, g: null },
-      S2: { amp: null, g: null },
-      N2: { amp: null, g: null },
-      K1: { amp: null, g: null },
-      O1: { amp: null, g: null }
-    };
-
-    function tideHeight(date) {
-      const hrs = (date - new Date(TIDE_CONSTANTS.epochUTC)) / 3.6e6;
-      let h = TIDE_CONSTANTS.Z0;
-      for (const k in TIDE_SPEEDS) {
-        const c = TIDE_CONSTANTS[k];
-        if (!c || c.amp == null || c.g == null) continue;
-        h += c.amp * Math.cos((TIDE_SPEEDS[k] * hrs - c.g) * Math.PI / 180);
-      }
-      return h;
-    }
-    function constantsReady() {
-      if (TIDE_CONSTANTS.Z0 == null) return false;
-      return Object.keys(TIDE_SPEEDS).some(k => TIDE_CONSTANTS[k] && TIDE_CONSTANTS[k].amp != null && TIDE_CONSTANTS[k].g != null);
-    }
-    function renderTides() {
-      const box = document.getElementById('mareas-data');
-      if (!constantsReady()) {
-        box.innerHTML =
-          '<p style="margin:.2rem 0 1rem;color:var(--texto);font-size:.97rem">' +
-          'Acá, la marea depende del río y del mar a la vez. ' +
-          'Consultá los horarios de pleamar y bajamar del día para Viedma:</p>' +
-          '<a class="btn btn-magenta" href="' + SHN_URL + '" target="_blank" rel="noopener">Ver marea en Viedma</a>' +
-          '<p class="tide-flag">Siempre verificá la marea antes de salir al agua.</p>';
-        return;
-      }
-      // Con constantes cargadas: reloj propio de fase + horarios de hoy
-      const now = new Date(), start = new Date(now); start.setHours(0, 0, 0, 0);
-      const step = 5 * 60 * 1000, pts = [];
-      for (let t = 0; t <= 24 * 60; t += 5) { pts.push({ d: new Date(start.getTime() + t * 60 * 1000), h: tideHeight(new Date(start.getTime() + t * 60 * 1000)) }); }
-      const ext = [];
-      for (let i = 1; i < pts.length - 1; i++) {
-        if ((pts[i].h > pts[i - 1].h && pts[i].h >= pts[i + 1].h) || (pts[i].h < pts[i - 1].h && pts[i].h <= pts[i + 1].h)) {
-          ext.push({ tipo: pts[i].h > pts[i - 1].h ? 'Pleamar' : 'Bajamar', d: pts[i].d, h: pts[i].h });
-        }
-      }
-      const fmt = d => d.toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit' });
-
-      // Fase actual: reloj circular propio (no el diseño de terceros — solo el dato es genérico)
-      let prevE = null, nextE = null;
-      for (let i = 0; i < ext.length; i++) {
-        if (ext[i].d <= now) prevE = ext[i];
-        if (ext[i].d > now && !nextE) nextE = ext[i];
-      }
-      let clockHTML = '';
-      if (prevE && nextE) {
-        const frac = Math.min(1, Math.max(0, (now - prevE.d) / (nextE.d - prevE.d)));
-        const subiendo = prevE.tipo === 'Bajamar';
-        const ang = (subiendo ? 180 + frac * 180 : frac * 180) * Math.PI / 180;
-        const R = 62, cx = 100, cy = 100;
-        const nx = (cx + R * Math.sin(ang)).toFixed(1), ny = (cy - R * Math.cos(ang)).toFixed(1);
-        const faltan = nextE.d - now, hrs = Math.floor(faltan / 3.6e6), mins = Math.round((faltan % 3.6e6) / 60000);
-        clockHTML =
-          '<div class="tide-clock"><svg viewBox="0 0 200 200" aria-hidden="true">' +
-          '<path d="M100 170 A70 70 0 0 1 100 30" fill="none" stroke="var(--azul)" stroke-width="8"/>' +
-          '<path d="M100 30 A70 70 0 0 1 100 170" fill="none" stroke="var(--profundo)" stroke-width="8"/>' +
-          '<line x1="100" y1="100" x2="' + nx + '" y2="' + ny + '" stroke="var(--tinta)" stroke-width="3" stroke-linecap="round"/>' +
-          '<circle cx="100" cy="100" r="4" fill="var(--tinta)"/>' +
-          '<text x="100" y="18" text-anchor="middle" class="tide-clock-lbl">Pleamar</text>' +
-          '<text x="100" y="190" text-anchor="middle" class="tide-clock-lbl">Bajamar</text>' +
-          '<text x="14" y="104" text-anchor="start" class="tide-clock-lbl tide-clock-lbl--sub">Subiendo</text>' +
-          '<text x="186" y="104" text-anchor="end" class="tide-clock-lbl tide-clock-lbl--baj">Bajando</text>' +
-          '</svg></div>' +
-          '<p class="tide-status">El nivel del agua está <strong>' + (subiendo ? 'subiendo' : 'bajando') + '</strong> en este momento. La <strong>' + nextE.tipo.toLowerCase() + '</strong> es en ' + (hrs > 0 ? hrs + ' h ' : '') + mins + ' min.</p>';
-      }
-
-      box.innerHTML = clockHTML + '<ul class="tide-list">' + ext.map(e =>
-        '<li><span>' + e.tipo + '</span><b>' + fmt(e.d) + ' · ' + e.h.toFixed(2) + ' m</b></li>').join('') +
-        '</ul><p class="tide-flag">Dato orientativo — verificá la tabla de mareas antes de salir.</p>';
-    }
-    renderTides();
 
   </script>
   <script>
