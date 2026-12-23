@@ -1159,6 +1159,13 @@
       gap: 1.4rem
     }
 
+    @media(min-width:601px) and (max-width:1199px) {
+      .equipo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 760px
+      }
+    }
+
     .instr h3 {
       font-size: 1.2rem;
       margin: .7rem 0 0;
@@ -1204,14 +1211,14 @@
       transform: rotateY(180deg);
       background: var(--profundo);
       color: #fff;
-      padding: .55rem .8rem;
+      padding: .9rem .8rem .55rem;
       display: flex;
       flex-direction: column;
       overflow-y: auto
     }
 
     .flip-back .certs {
-      margin: auto 0
+      margin: 0
     }
 
     .flip-back .certs li:first-child {
@@ -1229,6 +1236,10 @@
       line-height: 1.25;
       padding: .28rem 0;
       border-top: 1px solid rgba(255, 255, 255, .22)
+    }
+
+    .cert-ent {
+      white-space: nowrap
     }
 
     .flip-btn {
@@ -1286,7 +1297,7 @@
       }
     }
 
-    @media(max-width:520px) {
+    @media(max-width:600px) {
       .equipo-grid {
         grid-template-columns: 1fr;
         max-width: 360px;
@@ -1706,9 +1717,9 @@
               </div>
               <div class="flip-back" id="certs-sergio-campozano" aria-hidden="true">
                 <ul class="certs">
-                <li>Instructor de SUP · ASUPCA</li>
-                <li>Primeros auxilios, RCP y DEA · ACES Internacional</li>
-                <li>Prevención de lesiones en SUP · KineSUP</li>
+                <li>Instructor Superior de SUP <span class="cert-ent">(ASUPCA - 2024)</span></li>
+                <li>Instructor en Seguridad Acuática Esp. en deportes c/tabla <span class="cert-ent">(SUP+RESCUE - 2026)</span></li>
+                <li>Primer respondiente en Emergencias acuáticas en deportes con tabla <span class="cert-ent">(SUP+RESCUE - 2026)</span></li>
                 </ul>
               </div>
             </div>
@@ -1727,7 +1738,8 @@
               </div>
               <div class="flip-back" id="certs-dolly-perez" aria-hidden="true">
                 <ul class="certs">
-                <li>Instructora de SUP · ASUPCA</li>
+                <li>Instructora Superior de SUP <span class="cert-ent">(ASUPCA - 2025)</span></li>
+                <li>Primer respondiente en Emergencias acuáticas en deportes con tabla <span class="cert-ent">(SUP+RESCUE - 2025)</span></li>
                 </ul>
               </div>
             </div>
@@ -1746,7 +1758,9 @@
               </div>
               <div class="flip-back" id="certs-yesica-moller" aria-hidden="true">
                 <ul class="certs">
-                <li>Instructora de SUP · ASUPCA</li>
+                <li>Instructora Superior de SUP FW <span class="cert-ent">(ASUPCA - 2026)</span></li>
+                <li>Instructora en Seguridad Acuática Esp. en deportes c/tabla <span class="cert-ent">(SUP+RESCUE - 2026)</span></li>
+                <li>Primer respondiente en Emergencias acuáticas en deportes con tabla <span class="cert-ent">(SUP+RESCUE - 2026)</span></li>
                 </ul>
               </div>
             </div>
@@ -1765,9 +1779,9 @@
               </div>
               <div class="flip-back" id="certs-matias-gaitan" aria-hidden="true">
                 <ul class="certs">
-                <li>Instructor de SUP · ASUPCA</li>
-                <li>Seguridad acuática en deportes con tabla · SUP RESCUE</li>
-                <li>Primeros auxilios, RCP y DEA · ACES Internacional</li>
+                <li>Instructor Superior de SUP FW <span class="cert-ent">(ASUPCA - 2026)</span></li>
+                <li>Instructor en Seguridad Acuática Esp. en deportes c/tabla <span class="cert-ent">(SUP+RESCUE - 2026)</span></li>
+                <li>Primer respondiente en Emergencias acuáticas en deportes con tabla <span class="cert-ent">(SUP+RESCUE - 2026)</span></li>
                 </ul>
               </div>
             </div>
