@@ -376,6 +376,18 @@
       border-bottom: 1px solid var(--gris)
     }
 
+    /* Fondo de curvas de nivel en "Antes de salir al agua" */
+    .block.soft#clima {
+      background: #0cb0ee url('assets/fondo-clima-celeste.webp') center / cover no-repeat;
+      border: 0;
+    }
+    #clima .eyebrow, #clima .h2, #clima .clima-fecha { color: #0b1f2c; }
+    #clima .clima-fecha { font-weight: 700; }
+    #clima .cl-fuentes { padding: .6rem 1rem; border-radius: var(--radius); background: #fff; }
+    @media (max-width: 860px) {
+      .block.soft#clima { background-image: url('assets/fondo-clima-celeste-cel.webp'); }
+    }
+
     /* Nosotros */
     .nosotros-grid {
       display: grid;
