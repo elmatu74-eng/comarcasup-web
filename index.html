@@ -643,6 +643,28 @@
       aspect-ratio: 1600 / 579
     }
 
+    /* Cerrada: solo las primeras 11 (cierran filas completas en 4 y en 2 columnas) */
+    .gal.gal-cerrada button:nth-child(n+12) {
+      display: none
+    }
+
+    .gal-mas {
+      margin-top: 1.6rem;
+      text-align: center
+    }
+
+    .btn-gal {
+      background: #fff;
+      color: var(--azul);
+      border: 1px solid var(--azul);
+      cursor: pointer
+    }
+
+    .btn-gal:hover {
+      background: var(--azul);
+      color: #fff
+    }
+
     .gal img {
       width: 100%;
       height: 100%;
@@ -1920,47 +1942,47 @@
       <p class="eyebrow">En acción</p>
       <h2 class="h2">Clases y travesías en el río</h2>
       <div class="gal-marco">
-      <div class="gal" id="galeria-grid">
-        <button type="button" data-i="0"><img src="assets/galeria/g3.webp"
-            alt="Paddlers sobre el agua calma del río" loading="lazy"></button>
-        <button type="button" data-i="1"><img src="assets/galeria/g18.webp"
-            alt="Alumnos de Comarca SUP de pie sobre sus tablas, con chaleco y remo" style="object-position:55% 50%" loading="lazy"></button>
-        <button type="button" data-i="2"><img src="assets/galeria/g19.webp"
-            alt="Grupo con tablas de SUP detrás del cartel de Choele" style="object-position:28% 50%" loading="lazy"></button>
-        <button type="button" data-i="3"><img src="assets/galeria/g25.webp"
-            alt="Grupo de remadores compartiendo una mesa después de la salida" style="object-position:50% 80%" loading="lazy"></button>
-        <button type="button" class="gal-doble" data-i="4"><img src="assets/galeria/g10.webp"
+      <div class="gal gal-cerrada" id="galeria-grid">
+        <button type="button" class="gal-doble" data-i="0"><img src="assets/galeria/g10.webp"
             alt="Instructor de SUP dando una clase en la orilla del río" style="object-position:50% 60%" loading="lazy"></button>
-        <button type="button" class="gal-doble" data-i="5"><img src="assets/galeria/g20.webp"
+        <button type="button" class="gal-doble" data-i="1"><img src="assets/galeria/g20.webp"
             alt="Clase de Stand Up Paddle en el río con luz de otoño" loading="lazy"></button>
-        <button type="button" class="gal-wide" data-i="6"><img src="assets/galeria/g9.webp"
-            alt="Grupo de Comarca SUP con sus tablas frente al cartel de Viedma" loading="lazy"></button>
-        <button type="button" class="gal-alta" data-i="7"><img src="assets/galeria/g28.webp"
+        <button type="button" class="gal-alta" data-i="2"><img src="assets/galeria/g28.webp"
             alt="Instructor mostrando la técnica de remada a un grupo de alumnos" style="object-position:40% 50%" loading="lazy"></button>
-        <button type="button" class="gal-doble" data-i="8"><img src="assets/galeria/g14.webp"
-            alt="Grupo de travesía con los remos en alto en el río" style="object-position:50% 70%" loading="lazy"></button>
-        <button type="button" class="gal-alta" data-i="9"><img src="assets/galeria/g21.webp"
-            alt="Remadora de pie sobre una tabla de SUP junto a los álamos" style="object-position:50% 80%" loading="lazy"></button>
-        <button type="button" class="gal-doble" data-i="10"><img src="assets/galeria/g12.webp"
-            alt="Grupo de remadores sobre sus tablas, con el puente de fondo" style="object-position:50% 65%" loading="lazy"></button>
-        <button type="button" class="gal-doble" data-i="11"><img src="assets/galeria/g22.webp"
+        <button type="button" class="gal-doble" data-i="3"><img src="assets/galeria/g22.webp"
             alt="Cuatro alumnas remando de pie en aguas calmas" style="object-position:50% 70%" loading="lazy"></button>
-        <button type="button" data-i="12"><img src="assets/galeria/g26.webp"
-            alt="Remadoras sonriendo sobre las tablas durante una travesía" loading="lazy"></button>
-        <button type="button" data-i="13"><img src="assets/galeria/g17.webp"
-            alt="Grupo de Comarca SUP con la bandera y una tabla en la orilla" style="object-position:50% 50%" loading="lazy"></button>
-        <button type="button" class="gal-wide" data-i="14"><img src="assets/galeria/g27.webp"
-            alt="Equipo con pecheras de competencia y tablas de carrera en la costa" style="object-position:50% 45%" loading="lazy"></button>
-        <button type="button" class="gal-alta" data-i="15"><img src="assets/galeria/g2.webp"
+        <button type="button" class="gal-alta" data-i="4"><img src="assets/galeria/g21.webp"
+            alt="Remadora de pie sobre una tabla de SUP junto a los álamos" style="object-position:50% 80%" loading="lazy"></button>
+        <button type="button" class="gal-doble" data-i="5"><img src="assets/galeria/g12.webp"
+            alt="Grupo de remadores sobre sus tablas, con el puente de fondo" style="object-position:50% 65%" loading="lazy"></button>
+        <button type="button" data-i="6"><img src="assets/galeria/g18.webp"
+            alt="Alumnos de Comarca SUP de pie sobre sus tablas, con chaleco y remo" style="object-position:55% 50%" loading="lazy"></button>
+        <button type="button" data-i="7"><img src="assets/galeria/g3.webp"
+            alt="Paddlers sobre el agua calma del río" loading="lazy"></button>
+        <button type="button" data-i="8"><img src="assets/galeria/g19.webp"
+            alt="Grupo con tablas de SUP detrás del cartel de Choele" style="object-position:28% 50%" loading="lazy"></button>
+        <button type="button" data-i="9"><img src="assets/galeria/g25.webp"
+            alt="Grupo de remadores compartiendo una mesa después de la salida" style="object-position:50% 80%" loading="lazy"></button>
+        <button type="button" class="gal-wide" data-i="10"><img src="assets/galeria/g9.webp"
+            alt="Grupo de Comarca SUP con sus tablas frente al cartel de Viedma" loading="lazy"></button>
+        <button type="button" class="gal-alta" data-i="11"><img src="assets/galeria/g2.webp"
             alt="Grupo de SUP frente al puente carretero de Viedma" loading="lazy"></button>
-        <button type="button" class="gal-doble" data-i="16"><img src="assets/galeria/g13.webp"
+        <button type="button" class="gal-doble" data-i="12"><img src="assets/galeria/g13.webp"
             alt="Competidores de SUP con sus tablas paradas en la costa del río" style="object-position:50% 25%" loading="lazy"></button>
-        <button type="button" data-i="17"><img src="assets/galeria/g4.webp"
+        <button type="button" data-i="13"><img src="assets/galeria/g4.webp"
             alt="Equipo de Comarca SUP con trofeo en la costa" loading="lazy"></button>
-        <button type="button" class="gal-doble" data-i="18"><img src="assets/galeria/g11.webp"
+        <button type="button" class="gal-doble" data-i="14"><img src="assets/galeria/g11.webp"
             alt="Vista aérea de un encuentro de Comarca SUP en la costa" style="object-position:50% 40%" loading="lazy"></button>
-        <button type="button" data-i="19"><img src="assets/galeria/g7.webp"
+        <button type="button" data-i="15"><img src="assets/galeria/g7.webp"
             alt="Comunidad de Comarca SUP reunida en la orilla" loading="lazy"></button>
+        <button type="button" class="gal-wide" data-i="16"><img src="assets/galeria/g27.webp"
+            alt="Equipo con pecheras de competencia y tablas de carrera en la costa" style="object-position:50% 45%" loading="lazy"></button>
+        <button type="button" class="gal-doble" data-i="17"><img src="assets/galeria/g14.webp"
+            alt="Grupo de travesía con los remos en alto en el río" style="object-position:50% 70%" loading="lazy"></button>
+        <button type="button" data-i="18"><img src="assets/galeria/g26.webp"
+            alt="Remadoras sonriendo sobre las tablas durante una travesía" loading="lazy"></button>
+        <button type="button" data-i="19"><img src="assets/galeria/g17.webp"
+            alt="Grupo de Comarca SUP con la bandera y una tabla en la orilla" style="object-position:50% 50%" loading="lazy"></button>
         <button type="button" class="gal-alta" data-i="20"><img src="assets/galeria/g24.webp"
             alt="Práctica de primeros auxilios y RCP con muñeco de entrenamiento" style="object-position:50% 80%" loading="lazy"></button>
         <button type="button" class="gal-alta" data-i="21"><img src="assets/galeria/g23.webp"
@@ -1970,6 +1992,10 @@
         <button type="button" class="gal-doble" data-i="23"><img src="assets/galeria/g15.webp"
             alt="Grupos de SUP de distintas ciudades con sus banderas junto al río" style="object-position:50% 85%" loading="lazy"></button>
       </div>
+      </div>
+      <noscript><style>.gal-cerrada button:nth-child(n+12) { display: block !important } .gal-mas { display: none }</style></noscript>
+      <div class="gal-mas">
+        <button type="button" class="btn btn-gal" id="gal-mas" aria-expanded="false" aria-controls="galeria-grid">Ver más fotos</button>
       </div>
     </div>
   </section>
@@ -2188,6 +2214,13 @@
       function open(i) { show(i); lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false'); }
       function close() { lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); }
       document.querySelectorAll('#galeria-grid button').forEach(b => b.addEventListener('click', () => open(+b.dataset.i)));
+      const grilla = document.getElementById('galeria-grid'), mas = document.getElementById('gal-mas');
+      mas.addEventListener('click', () => {
+        const cerrada = grilla.classList.toggle('gal-cerrada');
+        mas.textContent = cerrada ? 'Ver más fotos' : 'Ver menos fotos';
+        mas.setAttribute('aria-expanded', String(!cerrada));
+        if (cerrada) mas.scrollIntoView({ block: 'center' });
+      });
       document.getElementById('lb-close').onclick = close;
       document.getElementById('lb-next').onclick = () => show(cur + 1);
       document.getElementById('lb-prev').onclick = () => show(cur - 1);
