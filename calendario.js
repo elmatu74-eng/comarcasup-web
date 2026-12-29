@@ -52,11 +52,16 @@
     a.appendChild(txt);
     return a;
   }
+  /* Las fechas que ya están como tarjeta destacada (data-evento-id visible) no se repiten en la lista */
+  var destacados = {};
+  Array.prototype.forEach.call(document.querySelectorAll('[data-evento-id]'), function (n) {
+    if (!n.hidden) destacados[n.getAttribute('data-evento-id')] = true;
+  });
   fetch(FUENTE + 'eventos.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (data) {
       var lista = (data.eventos || [])
-        .filter(function (e) { return fecha(e.hasta || e.desde) >= hoy; })
+        .filter(function (e) { return fecha(e.hasta || e.desde) >= hoy && !destacados[e.id]; })
         .sort(function (x, y) { return x.desde < y.desde ? -1 : x.desde > y.desde ? 1 : 0; });
       cont.textContent = '';
       if (!lista.length) { cont.appendChild(el('p', 'ev-vacio', 'Pronto sumamos nuevas fechas.')); return; }
